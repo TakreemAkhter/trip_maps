@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build outputs
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Local warehouse, alerts & raw scraped payloads
+*.duckdb
+*.duckdb.wal
+data/raw/
+data/cache/
+data/alerts/
+pipeline/raw/
+pipeline/cache/
+
+# Planning, design & architecture docs (kept out of repo for now)
+docs/
+WORKLOG.md
+DESIGN_AND_ARCHITECTURE.md
+ART_AND_DESIGN_SYSTEM.md
+OPERATORS_CATALOG.md
+DATA_CONTRACT_AND_POPULATION_PLAN.md
+*.excalidraw
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,376 @@
+{
+  "version": "1.0.0",
+  "data_mode": "live",
+  "generated_at": "2026-12-24T18:25:06Z",
+  "disclaimer": "Generated from local DuckDB Gold warehouse (Wayfarer's Atlas pipeline). Verify final prices/batches on operator websites.",
+  "hubs": [
+    {
+      "hub_id": "bengaluru",
+      "name": "Bengaluru",
+      "code": "BLR",
+      "map_x": 374.0,
+      "map_y": 786.0,
+      "flag_accent": "#E8B949"
+    },
+    {
+      "hub_id": "delhi",
+      "name": "Delhi",
+      "code": "DEL",
+      "map_x": 378.0,
+      "map_y": 332.0,
+      "flag_accent": "#D94E41"
+    },
+    {
+      "hub_id": "hyderabad",
+      "name": "Hyderabad",
+      "code": "HYD",
+      "map_x": 398.0,
+      "map_y": 658.0,
+      "flag_accent": "#3D9A5C"
+    },
+    {
+      "hub_id": "mumbai",
+      "name": "Mumbai",
+      "code": "BOM",
+      "map_x": 266.0,
+      "map_y": 586.0,
+      "flag_accent": "#4A89C7"
+    }
+  ],
+  "regions": [
+    {
+      "region_id": "andaman",
+      "name": "Andaman Islands",
+      "biome_theme": "island",
+      "zoom_bounds": {
+        "x": 775,
+        "y": 745,
+        "w": 95,
+        "h": 145
+      },
+      "center_x": 814.0,
+      "center_y": 812.0,
+      "cluster_min_zoom": 1.75
+    },
+    {
+      "region_id": "east_rajasthan",
+      "name": "Rajasthan",
+      "biome_theme": "desert",
+      "zoom_bounds": {
+        "x": 220,
+        "y": 325,
+        "w": 210,
+        "h": 210
+      },
+      "center_x": 318.0,
+      "center_y": 418.0,
+      "cluster_min_zoom": 1.45
+    },
+    {
+      "region_id": "gujarat_rajasthan",
+      "name": "Desert West",
+      "biome_theme": "desert",
+      "zoom_bounds": {
+        "x": 125,
+        "y": 320,
+        "w": 245,
+        "h": 225
+      },
+      "center_x": 235.0,
+      "center_y": 425.0,
+      "cluster_min_zoom": 1.45
+    },
+    {
+      "region_id": "himachal",
+      "name": "Himachal",
+      "biome_theme": "alpine",
+      "zoom_bounds": {
+        "x": 325,
+        "y": 185,
+        "w": 145,
+        "h": 115
+      },
+      "center_x": 374.0,
+      "center_y": 218.0,
+      "cluster_min_zoom": 1.65
+    },
+    {
+      "region_id": "karnataka_highlands",
+      "name": "Karnataka Hills",
+      "biome_theme": "forest",
+      "zoom_bounds": {
+        "x": 280,
+        "y": 690,
+        "w": 185,
+        "h": 185
+      },
+      "center_x": 348.0,
+      "center_y": 756.0,
+      "cluster_min_zoom": 1.55
+    },
+    {
+      "region_id": "kerala",
+      "name": "Kerala",
+      "biome_theme": "forest",
+      "zoom_bounds": {
+        "x": 308,
+        "y": 805,
+        "w": 92,
+        "h": 135
+      },
+      "center_x": 384.0,
+      "center_y": 872.0,
+      "cluster_min_zoom": 1.65
+    },
+    {
+      "region_id": "konkan_goa",
+      "name": "Konkan & Goa",
+      "biome_theme": "coast",
+      "zoom_bounds": {
+        "x": 255,
+        "y": 655,
+        "w": 85,
+        "h": 125
+      },
+      "center_x": 324.0,
+      "center_y": 718.0,
+      "cluster_min_zoom": 1.5
+    },
+    {
+      "region_id": "ladakh",
+      "name": "J&K & Ladakh",
+      "biome_theme": "alpine",
+      "zoom_bounds": {
+        "x": 320,
+        "y": 90,
+        "w": 140,
+        "h": 110
+      },
+      "center_x": 362.0,
+      "center_y": 140.0,
+      "cluster_min_zoom": 1.45
+    },
+    {
+      "region_id": "northeast",
+      "name": "Northeast",
+      "biome_theme": "forest",
+      "zoom_bounds": {
+        "x": 705,
+        "y": 335,
+        "w": 150,
+        "h": 135
+      },
+      "center_x": 766.0,
+      "center_y": 414.0,
+      "cluster_min_zoom": 1.65
+    },
+    {
+      "region_id": "uttarakhand",
+      "name": "Uttarakhand",
+      "biome_theme": "forest",
+      "zoom_bounds": {
+        "x": 395,
+        "y": 255,
+        "w": 95,
+        "h": 80
+      },
+      "center_x": 424.0,
+      "center_y": 286.0,
+      "cluster_min_zoom": 1.45
+    }
+  ],
+  "operators": [
+    {
+      "operator_id": "bhatakna",
+      "name": "Bhatakna",
+      "short_badge": "B",
+      "website": "https://www.bhatakna.com",
+      "scope": "regional_plus",
+      "start_model": "mixed",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Strong Mumbai/Pune bridge from Sahyadri weekends to Himalayan backpacking.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "captureatrip",
+      "name": "Capture A Trip",
+      "short_badge": "CA",
+      "website": "https://www.captureatrip.com",
+      "scope": "pan_india",
+      "start_model": "mixed",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Strong youth/Gen-Z appeal and festival specials (e.g., Ziro, Hornbill).",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "chalohoppo",
+      "name": "ChaloHoppo",
+      "short_badge": "CH",
+      "website": "https://www.chalohoppo.com",
+      "scope": "regional",
+      "start_model": "gateway_city",
+      "brand_accent": "#2E7D5B",
+      "typical_group_size": "8–12 pax",
+      "trust_notes": "Small-group Northeast specialists led by local hosts.",
+      "rating_summary": "4.8 avg (sample)"
+    },
+    {
+      "operator_id": "deshvidesh",
+      "name": "Desh Videsh Travels",
+      "short_badge": "DV",
+      "website": "https://www.deshvideshtravels.com",
+      "scope": "pan_india",
+      "start_model": "mixed",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Strong seasonal/winter fixed-departure calendar for youth.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "deyor",
+      "name": "Deyor",
+      "short_badge": "D",
+      "website": "https://www.deyor.in",
+      "scope": "pan_india",
+      "start_model": "mixed",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Blends backpacking, biking/road trips, and light trekking.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "escape2explore",
+      "name": "Escape2Explore",
+      "short_badge": "E",
+      "website": "https://www.escape2explore.com",
+      "scope": "regional_plus",
+      "start_model": "mixed",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Active South India weekend trek & camping catalog; verify solo vs. corporate outing mix.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "htc",
+      "name": "Hyderabad Trekking Company (HTC)",
+      "short_badge": "HT",
+      "website": "https://thehtc.in",
+      "scope": "regional",
+      "start_model": "major_hub",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Top Hyderabad youth community; filter out any temple-only trips during ingestion.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "justwravel",
+      "name": "JustWravel",
+      "short_badge": "JW",
+      "website": "https://www.justwravel.com",
+      "scope": "pan_india",
+      "start_model": "mixed",
+      "brand_accent": "#3D9A5C",
+      "typical_group_size": "14–22 pax",
+      "trust_notes": "Adventure-leaning treks, road trips, and Andaman/NE batches.",
+      "rating_summary": "4.6 avg (sample)"
+    },
+    {
+      "operator_id": "muddietrails",
+      "name": "Muddie Trails",
+      "short_badge": "MT",
+      "website": "https://www.muddietrails.com",
+      "scope": "regional_plus",
+      "start_model": "mixed",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Veteran Bengaluru community (since 2016) with high trip-captain ratings.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "nammatrip",
+      "name": "NammaTrip",
+      "short_badge": "NT",
+      "website": "https://nammatrip.in",
+      "scope": "regional",
+      "start_model": "major_hub",
+      "brand_accent": "#6B5CA5",
+      "typical_group_size": "18–30 pax",
+      "trust_notes": "Budget Karnataka & South weekend trips (pilgrimage trips filtered out).",
+      "rating_summary": "4.2 avg (sample)"
+    },
+    {
+      "operator_id": "plantheunplanned",
+      "name": "Plan The Unplanned",
+      "short_badge": "PT",
+      "website": "https://www.plantheunplanned.com",
+      "scope": "regional_plus",
+      "start_model": "mixed",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Strong safety & Leave-No-Trace ethos; covers Ghats weekends + Himalayan treks.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "treksandtrails",
+      "name": "Treks and Trails India",
+      "short_badge": "TA",
+      "website": "https://www.treksandtrails.org",
+      "scope": "regional",
+      "start_model": "mixed",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Established Mumbai/Pune trek operator; includes base-village and transit-linked starts.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "tripcat",
+      "name": "Tripcat",
+      "short_badge": "TC",
+      "website": "https://tripcat.it",
+      "scope": "regional",
+      "start_model": "major_hub",
+      "brand_accent": "#D97706",
+      "typical_group_size": "12–18 pax",
+      "trust_notes": "Bengaluru youth community focusing on South weekend escapes.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "wanderon",
+      "name": "WanderOn",
+      "short_badge": "WO",
+      "website": "https://www.wanderon.in",
+      "scope": "pan_india",
+      "start_model": "mixed",
+      "brand_accent": "#2E86AB",
+      "typical_group_size": "16–28 pax",
+      "trust_notes": "High-energy structured batches with dedicated trip captains.",
+      "rating_summary": "4.5 avg (sample)"
+    },
+    {
+      "operator_id": "youthcamping",
+      "name": "YouthCamping",
+      "short_badge": "Y",
+      "website": "https://www.youthcamping.in",
+      "scope": "regional_plus",
+      "start_model": "mixed",
+      "brand_accent": "#4A89C7",
+      "typical_group_size": "Size TBD",
+      "trust_notes": "Gujarat specialist covering Rann/state trips plus northern expeditions via train/flight links.",
+      "rating_summary": null
+    },
+    {
+      "operator_id": "zotrips",
+      "name": "ZoTrips (by Zostel)",
+      "short_badge": "ZO",
+      "website": "https://www.zotrips.com",
+      "scope": "pan_india",
+      "start_model": "mixed",
+      "brand_accent": "#E86A33",
+      "typical_group_size": "11–16 pax",
+      "trust_notes": "Hostel-culture community arm of Zostel; solo-first vibe.",
+      "rating_summary": "4.6 avg (sample)"
+    }
+  ]
+}

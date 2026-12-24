@@ -1,0 +1,3386 @@
+[
+  {
+    "destination_id": "havelock",
+    "name": "Havelock Island",
+    "state": "Andaman & Nicobar",
+    "region_id": "andaman",
+    "biome_theme": "island",
+    "map_x": 830.0,
+    "map_y": 784.0,
+    "vibes": [
+      "island",
+      "coast",
+      "adventure",
+      "solo",
+      "friends"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Swaraj Dweep — Radhanagar Beach sunsets, coral reef scuba diving, Elephant Beach snorkeling, and night bioluminescence kayaking.",
+    "permits_note": "Ferry ticket required (govt or private catamaran e.g. Makruzz/Green Ocean).",
+    "food": {
+      "is_famous": true,
+      "style": "Island Café & Grill",
+      "signature_dishes": [
+        "Chargrilled Snapper",
+        "Calamari",
+        "Tropical Smoothies"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/andaman.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Dreamy diving visibility (15–25m)."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Glassy turquoise seas."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Warm reef dives."
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Humid but calm water."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Southwest monsoon rolls in."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Choppy ferry crossings."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Low visibility; boats restricted."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Rainy & windy."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Early dry spells."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Scuba season kicks back off."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Clear calm reefs!"
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak dive & beach weather — book ferries early."
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "2.7h flight + 1.5h ferry",
+        "mode": "flight+ferry",
+        "cost_min": 12500,
+        "cost_max": 21500,
+        "gateway_city": "Port Blair → Ferry"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight + 1.5h ferry",
+        "mode": "flight+ferry",
+        "cost_min": 13000,
+        "cost_max": 22000,
+        "gateway_city": "Port Blair → Ferry"
+      },
+      "mumbai": {
+        "approx_hours": "3.5h flight + 1.5h ferry",
+        "mode": "flight+ferry",
+        "cost_min": 15000,
+        "cost_max": 25500,
+        "gateway_city": "Port Blair → Ferry"
+      },
+      "delhi": {
+        "approx_hours": "3.5h flight + 1.5h ferry",
+        "mode": "flight+ferry",
+        "cost_min": 15500,
+        "cost_max": 26500,
+        "gateway_city": "Port Blair → Ferry"
+      }
+    }
+  },
+  {
+    "destination_id": "neil",
+    "name": "Neil Island",
+    "state": "Andaman & Nicobar",
+    "region_id": "andaman",
+    "biome_theme": "island",
+    "map_x": 844.0,
+    "map_y": 816.0,
+    "vibes": [
+      "island",
+      "coast",
+      "offbeat",
+      "solo"
+    ],
+    "ideal_days_min": 1,
+    "ideal_days_max": 2,
+    "summary": "Shaheed Dweep — sleepy bicycle-friendly island with Natural Coral Bridge, sunrise at Sitapur, and zero rush.",
+    "permits_note": "Connected via inter-island ferry from Port Blair / Havelock.",
+    "food": {
+      "is_famous": false,
+      "style": "Simple Island Seafood",
+      "signature_dishes": [
+        "Tandoori Fish",
+        "Coconut Water"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/andaman.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Calm peaceful beaches."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Ideal tide pools & cycling."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Warm sunny days."
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Humid."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon begins."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Rough seas."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon rains."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Squally."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Quiet transition."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Snorkel visibility improves."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Serene beaches."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Sunny, calm, far quieter than Havelock."
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "2.7h flight + 2h ferry",
+        "mode": "flight+ferry",
+        "cost_min": 12500,
+        "cost_max": 21500,
+        "gateway_city": "Port Blair → Ferry"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight + 2h ferry",
+        "mode": "flight+ferry",
+        "cost_min": 13000,
+        "cost_max": 22000,
+        "gateway_city": "Port Blair → Ferry"
+      },
+      "mumbai": {
+        "approx_hours": "3.5h flight + 2h ferry",
+        "mode": "flight+ferry",
+        "cost_min": 15000,
+        "cost_max": 25500,
+        "gateway_city": "Port Blair → Ferry"
+      },
+      "delhi": {
+        "approx_hours": "3.5h flight + 2h ferry",
+        "mode": "flight+ferry",
+        "cost_min": 15500,
+        "cost_max": 26500,
+        "gateway_city": "Port Blair → Ferry"
+      }
+    }
+  },
+  {
+    "destination_id": "port_blair",
+    "name": "Port Blair",
+    "state": "Andaman & Nicobar",
+    "region_id": "andaman",
+    "biome_theme": "island",
+    "map_x": 808.0,
+    "map_y": 848.0,
+    "vibes": [
+      "island",
+      "coast",
+      "solo",
+      "friends"
+    ],
+    "ideal_days_min": 1,
+    "ideal_days_max": 2,
+    "summary": "Gateway harbor to the Andaman archipelago — Cellular Jail light show, Chidiya Tapu sunsets, and ferry hub.",
+    "permits_note": "Standard Indian ID suffices for main tourist islands; restricted tribal islands off-limits.",
+    "food": {
+      "is_famous": true,
+      "style": "Andaman Seafood",
+      "signature_dishes": [
+        "Grilled Lobster",
+        "Fish Curry",
+        "Coconut Prawn"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/andaman.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Calm ferries & sunny days."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Top visibility for diving."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Warm, clear water."
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Humid afternoons."
+      },
+      "5": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Early monsoon arrives mid-May."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Rough seas; ferry cancellations common."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon rain."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Squally seas."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Clearing late Sep."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Dive season reopens."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Calm seas & crystal reefs."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Prime island-hopping season!"
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "2.7h flight",
+        "mode": "flight+ferry",
+        "cost_min": 10000,
+        "cost_max": 18000,
+        "gateway_city": "Port Blair (IXZ)"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight",
+        "mode": "flight+ferry",
+        "cost_min": 10500,
+        "cost_max": 18500,
+        "gateway_city": "Port Blair (IXZ)"
+      },
+      "mumbai": {
+        "approx_hours": "3.5h flight",
+        "mode": "flight+ferry",
+        "cost_min": 12500,
+        "cost_max": 22000,
+        "gateway_city": "Port Blair (IXZ)"
+      },
+      "delhi": {
+        "approx_hours": "3.5h flight",
+        "mode": "flight+ferry",
+        "cost_min": 13000,
+        "cost_max": 23000,
+        "gateway_city": "Port Blair (IXZ)"
+      }
+    }
+  },
+  {
+    "destination_id": "jaipur",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "region_id": "east_rajasthan",
+    "biome_theme": "desert",
+    "map_x": 334.0,
+    "map_y": 388.0,
+    "vibes": [
+      "friends",
+      "solo",
+      "road_trip"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Pink City hilltop forts (Nahargarh sunset!), rooftop social hostels, vibrant bazaars, and easy weekend hop from Delhi.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "Royal Rajasthani Street",
+      "signature_dishes": [
+        "Pyaaz Kachori",
+        "Dal Baati",
+        "Ghewar"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/kutch.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp golden fort weather!"
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp golden fort weather!"
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm afternoons."
+      },
+      "4": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Extreme heat (40–45°C) Apr–Jun."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Extreme heat (40–45°C) Apr–Jun."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Extreme heat (40–45°C) Apr–Jun."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Extreme heat (40–45°C) Apr–Jun."
+      },
+      "8": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm afternoons."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm afternoons."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp golden fort weather!"
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp golden fort weather!"
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Crisp golden fort weather!"
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "5h bus/train",
+        "mode": "bus/train",
+        "cost_min": 800,
+        "cost_max": 1800,
+        "gateway_city": "Jaipur"
+      },
+      "mumbai": {
+        "approx_hours": "1.8h flight / 16h train",
+        "mode": "flight",
+        "cost_min": 5500,
+        "cost_max": 10500,
+        "gateway_city": "Jaipur (JAI)"
+      },
+      "bengaluru": {
+        "approx_hours": "2.6h flight",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 14000,
+        "gateway_city": "Jaipur (JAI)"
+      },
+      "hyderabad": {
+        "approx_hours": "2.2h flight",
+        "mode": "flight",
+        "cost_min": 7500,
+        "cost_max": 12500,
+        "gateway_city": "Jaipur (JAI)"
+      }
+    }
+  },
+  {
+    "destination_id": "udaipur",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "region_id": "east_rajasthan",
+    "biome_theme": "desert",
+    "map_x": 276.0,
+    "map_y": 462.0,
+    "vibes": [
+      "solo",
+      "friends",
+      "road_trip"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 4,
+    "summary": "Lakeside white-city hostels, Aravalli sunset viewpoints, Fateh Sagar cafés, and relaxed old-town lanes.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "Mewari Lakeside",
+      "signature_dishes": [
+        "Mirchi Bada",
+        "Gatte ki Sabzi",
+        "Kulhad Chai"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/kutch.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime lake breezes & clear skies!"
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime lake breezes & clear skies!"
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush Aravalli monsoon views."
+      },
+      "4": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Hot dry summer Apr–Jun."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Hot dry summer Apr–Jun."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Hot dry summer Apr–Jun."
+      },
+      "7": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush Aravalli monsoon views."
+      },
+      "8": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush Aravalli monsoon views."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush Aravalli monsoon views."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime lake breezes & clear skies!"
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime lake breezes & clear skies!"
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Prime lake breezes & clear skies!"
+      }
+    },
+    "reachability": {
+      "mumbai": {
+        "approx_hours": "1.5h flight / 13h train",
+        "mode": "flight",
+        "cost_min": 5500,
+        "cost_max": 10500,
+        "gateway_city": "Udaipur (UDR)"
+      },
+      "delhi": {
+        "approx_hours": "1.4h flight / 12h train",
+        "mode": "bus/train",
+        "cost_min": 1800,
+        "cost_max": 4500,
+        "gateway_city": "Udaipur"
+      },
+      "bengaluru": {
+        "approx_hours": "2.4h flight",
+        "mode": "flight",
+        "cost_min": 8000,
+        "cost_max": 13500,
+        "gateway_city": "Udaipur (UDR)"
+      },
+      "hyderabad": {
+        "approx_hours": "2h flight",
+        "mode": "flight",
+        "cost_min": 7000,
+        "cost_max": 12000,
+        "gateway_city": "Udaipur (UDR)"
+      }
+    }
+  },
+  {
+    "destination_id": "jaisalmer",
+    "name": "Jaisalmer",
+    "state": "Rajasthan",
+    "region_id": "gujarat_rajasthan",
+    "biome_theme": "desert",
+    "map_x": 225.0,
+    "map_y": 368.0,
+    "vibes": [
+      "friends",
+      "road_trip",
+      "solo",
+      "offbeat"
+    ],
+    "ideal_days_min": 3,
+    "ideal_days_max": 4,
+    "summary": "Golden living fort, Sam sand-dune camps under Milky Way skies, and vibrant desert folk nights.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "Rajasthani Desert",
+      "signature_dishes": [
+        "Dal Baati Churma",
+        "Pyaaz Kachori",
+        "Ker Sangri"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/kutch.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Cool sunny days, starry 6°C nights."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Desert Festival vibes!"
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm afternoons begin."
+      },
+      "4": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "40–45°C desert heat."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Extreme heat — skip."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Scorching."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Humid hot."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Still hot."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Cooling begins late Sep."
+      },
+      "10": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Golden sunsets return."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime dunes camping weather."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak season — lively desert camps!"
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "14h train / 1.5h flight",
+        "mode": "bus/train",
+        "cost_min": 2000,
+        "cost_max": 4800,
+        "gateway_city": "Jaisalmer"
+      },
+      "mumbai": {
+        "approx_hours": "2h flight / 18h train",
+        "mode": "flight",
+        "cost_min": 6500,
+        "cost_max": 12000,
+        "gateway_city": "Jodhpur / Jaisalmer"
+      },
+      "bengaluru": {
+        "approx_hours": "3.5h flight",
+        "mode": "flight",
+        "cost_min": 9500,
+        "cost_max": 16000,
+        "gateway_city": "Jodhpur / Jaisalmer"
+      },
+      "hyderabad": {
+        "approx_hours": "3h flight",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 14500,
+        "gateway_city": "Jodhpur / Jaisalmer"
+      }
+    }
+  },
+  {
+    "destination_id": "kutch",
+    "name": "Rann of Kutch",
+    "state": "Gujarat",
+    "region_id": "gujarat_rajasthan",
+    "biome_theme": "desert",
+    "map_x": 168.0,
+    "map_y": 448.0,
+    "vibes": [
+      "road_trip",
+      "friends",
+      "offbeat",
+      "solo"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 4,
+    "summary": "Endless glowing white salt desert under full-moon winter skies, Bhunga village stays, and Dholavira ruins.",
+    "permits_note": "White Rann entry permit issued online / at Bhirandiyara checkpost.",
+    "food": {
+      "is_famous": true,
+      "style": "Kutchi & Gujarati",
+      "signature_dishes": [
+        "Kutchi Dabeli",
+        "Bajra Rotlo",
+        "Khichdi Kadhi"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/kutch.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Prime Rann Utsav season; chilly desert nights."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Great weather; final weeks of Rann Utsav."
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Days heat up quickly."
+      },
+      "4": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Extreme desert heat (40°C+)."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Severe heat."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Hot & pre-monsoon."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Salt flat flooded by monsoon."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Underwater; Rann closed."
+      },
+      "9": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Receding water; starts drying in October."
+      },
+      "10": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Salt crust starts forming late Oct."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Festival opens — crisp evenings!"
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak white salt desert + full-moon nights!"
+      }
+    },
+    "reachability": {
+      "mumbai": {
+        "approx_hours": "12h train / 1.5h flight",
+        "mode": "flight",
+        "cost_min": 4200,
+        "cost_max": 8500,
+        "gateway_city": "Bhuj (BHJ)"
+      },
+      "delhi": {
+        "approx_hours": "2h flight / 16h train",
+        "mode": "flight",
+        "cost_min": 6500,
+        "cost_max": 11500,
+        "gateway_city": "Bhuj / Ahmedabad"
+      },
+      "bengaluru": {
+        "approx_hours": "3.5h flight",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 14000,
+        "gateway_city": "Ahmedabad / Bhuj"
+      },
+      "hyderabad": {
+        "approx_hours": "3h flight",
+        "mode": "flight",
+        "cost_min": 7500,
+        "cost_max": 12500,
+        "gateway_city": "Ahmedabad / Bhuj"
+      }
+    }
+  },
+  {
+    "destination_id": "bir",
+    "name": "Bir Billing",
+    "state": "Himachal Pradesh",
+    "region_id": "himachal",
+    "biome_theme": "alpine",
+    "map_x": 334.0,
+    "map_y": 252.0,
+    "vibes": [
+      "solo",
+      "peaks",
+      "adventure"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "India's paragliding capital with sunset landing sites, Tibetan bakeries, and remote-worker hostel energy.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "Tibetan & Himachali Café",
+      "signature_dishes": [
+        "Laphing",
+        "Thukpa",
+        "Mud Coffee"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Cold evenings; flying depends on clear thermals."
+      },
+      "2": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Peaceful café vibe, light layers needed."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime paragliding thermals return."
+      },
+      "4": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp spring skies."
+      },
+      "5": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Popular weekend escape."
+      },
+      "6": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Warm valleys; pre-monsoon showers late June."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Paragliding suspended during monsoon."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Paragliding suspended (typically mid-Jul to mid-Sep)."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Flying resumes mid-September."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Paragliding World Cup season — epic skies."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Golden sunsets & ideal flying."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Sunny clear flying days, chilly nights."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "10–12h overnight",
+        "mode": "bus",
+        "cost_min": 1800,
+        "cost_max": 3000,
+        "gateway_city": "Bir"
+      },
+      "mumbai": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 13000,
+        "gateway_city": "Delhi / Kangra"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + bus",
+        "mode": "flight",
+        "cost_min": 10000,
+        "cost_max": 15500,
+        "gateway_city": "Delhi / Kangra"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 9000,
+        "cost_max": 14000,
+        "gateway_city": "Delhi / Kangra"
+      }
+    }
+  },
+  {
+    "destination_id": "jibhi_tirthan",
+    "name": "Jibhi & Tirthan",
+    "state": "Himachal Pradesh",
+    "region_id": "himachal",
+    "biome_theme": "forest",
+    "map_x": 382.0,
+    "map_y": 272.0,
+    "vibes": [
+      "offbeat",
+      "solo",
+      "friends",
+      "peaks"
+    ],
+    "ideal_days_min": 3,
+    "ideal_days_max": 4,
+    "summary": "Quiet wooden A-frame treehouses, Serolsar Lake forest hikes, Jalori Pass views, and chilled riverside trout cafés.",
+    "permits_note": null,
+    "food": {
+      "is_famous": false,
+      "style": "Himachali Homestay",
+      "signature_dishes": [
+        "River Trout",
+        "Siddu",
+        "Rajma Chawal"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Snowy winter calm; pack warm layers."
+      },
+      "2": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Snowy winter calm; pack warm layers."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp cedar forest & Jalori Pass skies."
+      },
+      "4": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp cedar forest & Jalori Pass skies."
+      },
+      "5": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Crisp cedar forest & Jalori Pass skies."
+      },
+      "6": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Snowy winter calm; pack warm layers."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon roadblock risk Jul–Aug."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon roadblock risk Jul–Aug."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Snowy winter calm; pack warm layers."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp cedar forest & Jalori Pass skies."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp cedar forest & Jalori Pass skies."
+      },
+      "12": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Snowy winter calm; pack warm layers."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "11–12h overnight",
+        "mode": "bus",
+        "cost_min": 1900,
+        "cost_max": 3200,
+        "gateway_city": "Aut Tunnel / Jibhi"
+      },
+      "mumbai": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 13500,
+        "gateway_city": "Delhi / Chandigarh"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + bus",
+        "mode": "flight",
+        "cost_min": 10500,
+        "cost_max": 16000,
+        "gateway_city": "Delhi / Chandigarh"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 9000,
+        "cost_max": 14000,
+        "gateway_city": "Delhi / Chandigarh"
+      }
+    }
+  },
+  {
+    "destination_id": "kasol",
+    "name": "Kasol & Tosh",
+    "state": "Himachal Pradesh",
+    "region_id": "himachal",
+    "biome_theme": "alpine",
+    "map_x": 398.0,
+    "map_y": 252.0,
+    "vibes": [
+      "peaks",
+      "solo",
+      "friends",
+      "adventure"
+    ],
+    "ideal_days_min": 3,
+    "ideal_days_max": 5,
+    "summary": "Parvati Valley backpacking classic with pine hikes to Kheerganga, riverside hostels, and cozy café culture.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "Himachali Café & Israeli",
+      "signature_dishes": [
+        "Siddu",
+        "Shakshuka",
+        "Trout"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Snowy upper villages (Tosh/Kheerganga closed during heavy snow)."
+      },
+      "2": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Crisp winter sun; great hostel vibe."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Pleasant spring days & café scene wakes up."
+      },
+      "4": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime Kheerganga weather."
+      },
+      "5": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Summer escape rush from Delhi."
+      },
+      "6": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Busy weekends; book early."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon — landslide & river-swell alerts common."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Peak monsoon disruption risk on Mandi–Bhuntar highway."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush post-monsoon greenery clearing up late September."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Clear mountain skies & crisp hikes."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Golden autumn & peaceful trails."
+      },
+      "12": {
+        "weather_status": "shoulder",
+        "crowd_level": "packed",
+        "note": "New Year crowd surge; cold nights (0–4°C)."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "11–13h overnight",
+        "mode": "bus",
+        "cost_min": 2000,
+        "cost_max": 3400,
+        "gateway_city": "Bhuntar / Kasol"
+      },
+      "mumbai": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 13500,
+        "gateway_city": "Delhi / Chandigarh"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + bus",
+        "mode": "flight",
+        "cost_min": 10500,
+        "cost_max": 16000,
+        "gateway_city": "Delhi / Chandigarh"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 9000,
+        "cost_max": 14000,
+        "gateway_city": "Delhi / Chandigarh"
+      }
+    }
+  },
+  {
+    "destination_id": "manali",
+    "name": "Manali",
+    "state": "Himachal Pradesh",
+    "region_id": "himachal",
+    "biome_theme": "alpine",
+    "map_x": 362.0,
+    "map_y": 222.0,
+    "vibes": [
+      "peaks",
+      "friends",
+      "adventure",
+      "road_trip"
+    ],
+    "ideal_days_min": 3,
+    "ideal_days_max": 5,
+    "summary": "Old Manali hostels, Atal Tunnel gateway to Sissu, cedar forests, and jumping-off point for summer Himalayan loops.",
+    "permits_note": "Rohtang Pass permit required if visiting beyond Solang.",
+    "food": {
+      "is_famous": false,
+      "style": "Old Manali Café & Trout",
+      "signature_dishes": [
+        "River Trout",
+        "Momos",
+        "Wood-fired Pizza"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "shoulder",
+        "crowd_level": "packed",
+        "note": "Snow seekers flock to Solang & Sissu."
+      },
+      "2": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Best chance of crisp snow without NYE rush."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Pleasant days, lingering high snow."
+      },
+      "4": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Great weather before summer peaks."
+      },
+      "5": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Heavy school-holiday traffic."
+      },
+      "6": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Very busy; Spiti/Ladakh highways open."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon flood/landslide alerts along Beas corridor."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Frequent road advisories; skip if flexible."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Freshly washed valleys, calmer cafes."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Autumn sunshine & clear passes."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Quiet off-peak gem before snow."
+      },
+      "12": {
+        "weather_status": "shoulder",
+        "crowd_level": "packed",
+        "note": "Snow possible around Sissu; heavy year-end traffic."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "12–14h overnight",
+        "mode": "bus",
+        "cost_min": 2200,
+        "cost_max": 3800,
+        "gateway_city": "Manali"
+      },
+      "mumbai": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 9000,
+        "cost_max": 14000,
+        "gateway_city": "Delhi / Chandigarh"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + bus",
+        "mode": "flight",
+        "cost_min": 11000,
+        "cost_max": 16500,
+        "gateway_city": "Delhi / Chandigarh"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 9500,
+        "cost_max": 14500,
+        "gateway_city": "Delhi / Chandigarh"
+      }
+    }
+  },
+  {
+    "destination_id": "spiti",
+    "name": "Spiti Valley",
+    "state": "Himachal Pradesh",
+    "region_id": "himachal",
+    "biome_theme": "alpine",
+    "map_x": 424.0,
+    "map_y": 212.0,
+    "vibes": [
+      "peaks",
+      "road_trip",
+      "solo",
+      "adventure",
+      "offbeat"
+    ],
+    "ideal_days_min": 6,
+    "ideal_days_max": 9,
+    "summary": "High-altitude cold desert with cliffside monasteries, stark lunar valleys, and stargazing skies. Summer loops run Jun–Sep; Winter Spiti takes the Shimla side only.",
+    "permits_note": "ILP needed for foreign nationals near Sumdo/Tabo; Indian citizens carry govt ID.",
+    "food": {
+      "is_famous": false,
+      "style": "Simple Himalayan & Tibetan",
+      "signature_dishes": [
+        "Thukpa",
+        "Tingmo",
+        "Butter Tea"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Winter expedition only via Shimla (-18°C); Kunzum Pass closed."
+      },
+      "2": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Snowbound roads; only specialist winter batches run."
+      },
+      "3": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Thaw & avalanche risk; Manali axis closed."
+      },
+      "4": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Chandratal & Kunzum Pass remain closed."
+      },
+      "5": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Shimla–Kaza open; Manali loop opens late May/Jun."
+      },
+      "6": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Full circuit opens! Best balance of snow walls & blue skies."
+      },
+      "7": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak road-trip season; watch monsoon landslides in lower Himachal."
+      },
+      "8": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Clear inside Spiti; lower approach highways see occasional delays."
+      },
+      "9": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Golden autumn tones & crisp visibility — arguably the best month."
+      },
+      "10": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Early frost; Chandratal closes mid-to-late October."
+      },
+      "11": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Kunzum Pass closed; deep winter sets in."
+      },
+      "12": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Summer loop closed. Winter Spiti (Shimla axis) only for cold-ready groups."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "12–14h to Shimla/Manali",
+        "mode": "bus",
+        "cost_min": 2200,
+        "cost_max": 3600,
+        "gateway_city": "Shimla / Manali"
+      },
+      "mumbai": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 9000,
+        "cost_max": 14500,
+        "gateway_city": "Delhi / Chandigarh"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + bus",
+        "mode": "flight",
+        "cost_min": 11000,
+        "cost_max": 17000,
+        "gateway_city": "Delhi / Chandigarh"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight + bus",
+        "mode": "flight",
+        "cost_min": 9500,
+        "cost_max": 15000,
+        "gateway_city": "Delhi / Chandigarh"
+      }
+    }
+  },
+  {
+    "destination_id": "coorg",
+    "name": "Coorg & Chikmagalur",
+    "state": "Karnataka",
+    "region_id": "karnataka_highlands",
+    "biome_theme": "forest",
+    "map_x": 334.0,
+    "map_y": 788.0,
+    "vibes": [
+      "friends",
+      "solo",
+      "adventure",
+      "road_trip"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Coffee-estate hills, Abbey & Hebbe waterfalls, Mullayanagiri sunrise ridges — quintessential Bengaluru weekend escape.",
+    "permits_note": "Forest trek slots (Tadiandamol / Kudremukh) capped daily.",
+    "food": {
+      "is_famous": true,
+      "style": "Kodava & Malnad",
+      "signature_dishes": [
+        "Pandi Curry",
+        "Akki Roti",
+        "Filter Coffee"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/kerala.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp coffee-blossom mornings & clear peaks."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp coffee-blossom mornings & clear peaks."
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm midday, pleasant estate evenings."
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm midday, pleasant estate evenings."
+      },
+      "5": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm midday, pleasant estate evenings."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon rain & leeches Jun–Aug."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon rain & leeches Jun–Aug."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon rain & leeches Jun–Aug."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm midday, pleasant estate evenings."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp coffee-blossom mornings & clear peaks."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp coffee-blossom mornings & clear peaks."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Crisp coffee-blossom mornings & clear peaks."
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "5–6h overnight",
+        "mode": "bus",
+        "cost_min": 1000,
+        "cost_max": 1900,
+        "gateway_city": "Madikeri / Chikmagalur"
+      },
+      "hyderabad": {
+        "approx_hours": "12h overnight / flight",
+        "mode": "bus/train",
+        "cost_min": 2400,
+        "cost_max": 5500,
+        "gateway_city": "Bengaluru / Mysuru"
+      },
+      "mumbai": {
+        "approx_hours": "1.8h flight + 5h drive",
+        "mode": "flight",
+        "cost_min": 6500,
+        "cost_max": 11500,
+        "gateway_city": "Bengaluru / Mangaluru"
+      },
+      "delhi": {
+        "approx_hours": "2.8h flight + 5h drive",
+        "mode": "flight",
+        "cost_min": 9500,
+        "cost_max": 15000,
+        "gateway_city": "Bengaluru (BLR)"
+      }
+    }
+  },
+  {
+    "destination_id": "hampi",
+    "name": "Hampi",
+    "state": "Karnataka",
+    "region_id": "karnataka_highlands",
+    "biome_theme": "desert",
+    "map_x": 366.0,
+    "map_y": 724.0,
+    "vibes": [
+      "solo",
+      "friends",
+      "offbeat",
+      "road_trip"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Surreal golden boulder landscapes, Vijayanagara ruins, Hippie Island cliff cafés, coracle rides, and bouldering culture.",
+    "permits_note": null,
+    "food": {
+      "is_famous": false,
+      "style": "Cafe & North Karnataka",
+      "signature_dishes": [
+        "Jolada Rotti",
+        "Mango Tree Thali"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/kutch.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Golden sunsets & breezy ruins cycling."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Golden sunsets & breezy ruins cycling."
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush monsoon green or warm shoulder."
+      },
+      "4": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Brutal 38–42°C boulder heat Apr–Jun."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Brutal 38–42°C boulder heat Apr–Jun."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Brutal 38–42°C boulder heat Apr–Jun."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Brutal 38–42°C boulder heat Apr–Jun."
+      },
+      "8": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush monsoon green or warm shoulder."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush monsoon green or warm shoulder."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Golden sunsets & breezy ruins cycling."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Golden sunsets & breezy ruins cycling."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Golden sunsets & breezy ruins cycling."
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "7–8h overnight",
+        "mode": "bus/train",
+        "cost_min": 1200,
+        "cost_max": 2400,
+        "gateway_city": "Hospet"
+      },
+      "hyderabad": {
+        "approx_hours": "8–9h overnight",
+        "mode": "bus/train",
+        "cost_min": 1400,
+        "cost_max": 2600,
+        "gateway_city": "Hospet"
+      },
+      "mumbai": {
+        "approx_hours": "12–14h train/bus",
+        "mode": "bus/train",
+        "cost_min": 1800,
+        "cost_max": 3600,
+        "gateway_city": "Hospet"
+      },
+      "delhi": {
+        "approx_hours": "2.5h flight + 5h drive",
+        "mode": "flight",
+        "cost_min": 9000,
+        "cost_max": 14500,
+        "gateway_city": "Hubballi / Bengaluru"
+      }
+    }
+  },
+  {
+    "destination_id": "alleppey",
+    "name": "Alleppey",
+    "state": "Kerala",
+    "region_id": "kerala",
+    "biome_theme": "coast",
+    "map_x": 340.0,
+    "map_y": 884.0,
+    "vibes": [
+      "coast",
+      "friends",
+      "solo"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 2,
+    "summary": "Palm-fringed backwater canals, sunrise shikara kayaking, golden Marari Beach, and classic kettuvallam houseboats.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "Kuttanad Backwater",
+      "signature_dishes": [
+        "Karimeen Pollichathu",
+        "Prawn Roast",
+        "Palappam"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/kerala.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Breezy canal mornings."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Warm sunny water."
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Getting humid."
+      },
+      "4": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Humid heat."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Sultry pre-monsoon."
+      },
+      "6": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Atmospheric rain on canals."
+      },
+      "7": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Snake-boat race season prep!"
+      },
+      "8": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Nehru Trophy Boat Race energy."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Green & serene."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Ideal post-monsoon humidity."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Golden backwater sunsets."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak houseboat season — book early."
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "10–11h train/bus",
+        "mode": "bus/train",
+        "cost_min": 1600,
+        "cost_max": 3000,
+        "gateway_city": "Kochi / Alappuzha"
+      },
+      "hyderabad": {
+        "approx_hours": "1.5h flight + 2h drive",
+        "mode": "flight",
+        "cost_min": 6500,
+        "cost_max": 11000,
+        "gateway_city": "Kochi (COK)"
+      },
+      "mumbai": {
+        "approx_hours": "2h flight + 2h drive",
+        "mode": "flight",
+        "cost_min": 7500,
+        "cost_max": 12500,
+        "gateway_city": "Kochi (COK)"
+      },
+      "delhi": {
+        "approx_hours": "3.2h flight + 2h drive",
+        "mode": "flight",
+        "cost_min": 10000,
+        "cost_max": 15500,
+        "gateway_city": "Kochi (COK)"
+      }
+    }
+  },
+  {
+    "destination_id": "munnar",
+    "name": "Munnar",
+    "state": "Kerala",
+    "region_id": "kerala",
+    "biome_theme": "forest",
+    "map_x": 372.0,
+    "map_y": 858.0,
+    "vibes": [
+      "peaks",
+      "friends",
+      "solo",
+      "road_trip"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Rolling emerald tea carpets, Kolukkumalai sunrise jeep rides above the clouds, and crisp high-range air.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "High-Range Kerala",
+      "signature_dishes": [
+        "Appam & Stew",
+        "Puttu Kadala",
+        "Estate Cardamom Tea"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/kerala.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp sunrise cloud beds!"
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Clear tea-estate vistas."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Pleasant cool mornings."
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Mild summer escape."
+      },
+      "5": {
+        "weather_status": "shoulder",
+        "crowd_level": "packed",
+        "note": "Holiday crowds."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Dense fog & monsoon rain."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon rain alerts."
+      },
+      "8": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Dramatic misty green."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Refreshing post-rain trails."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime cloud-sunrise season."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Lush, crisp & calm."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak winter hill-station magic!"
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "9–10h overnight",
+        "mode": "bus",
+        "cost_min": 1600,
+        "cost_max": 2800,
+        "gateway_city": "Munnar / Kochi"
+      },
+      "hyderabad": {
+        "approx_hours": "1.5h flight + 4h drive",
+        "mode": "flight",
+        "cost_min": 7000,
+        "cost_max": 11500,
+        "gateway_city": "Kochi (COK)"
+      },
+      "mumbai": {
+        "approx_hours": "2h flight + 4h drive",
+        "mode": "flight",
+        "cost_min": 8000,
+        "cost_max": 13000,
+        "gateway_city": "Kochi (COK)"
+      },
+      "delhi": {
+        "approx_hours": "3.2h flight + 4h drive",
+        "mode": "flight",
+        "cost_min": 10500,
+        "cost_max": 16500,
+        "gateway_city": "Kochi (COK)"
+      }
+    }
+  },
+  {
+    "destination_id": "varkala",
+    "name": "Varkala",
+    "state": "Kerala",
+    "region_id": "kerala",
+    "biome_theme": "coast",
+    "map_x": 354.0,
+    "map_y": 910.0,
+    "vibes": [
+      "coast",
+      "solo",
+      "friends",
+      "adventure"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Dramatic red laterite cliff cafés above the Arabian Sea, surf schools, Munroe Island mangrove kayaks, and chill solo vibes.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "Cliff Café & Malabar",
+      "signature_dishes": [
+        "Grilled Red Snapper",
+        "Kerala Parotta",
+        "Cold Brew"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/gokarna.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime surf & cliff-sunset weather."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Sunny & breezy."
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Humid afternoons."
+      },
+      "4": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Hot coastal humidity."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Very warm."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Rough monsoon surf; cliffs quiet."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon swells."
+      },
+      "8": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Quiet off-season cafés."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Season waking back up."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Surf & sunsets return."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Awesome solo backpacker crowd."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak cliff café & beach vibes!"
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "11–13h overnight",
+        "mode": "bus/train",
+        "cost_min": 1800,
+        "cost_max": 3200,
+        "gateway_city": "Varkala / Trivandrum"
+      },
+      "hyderabad": {
+        "approx_hours": "1.6h flight + 1.5h drive",
+        "mode": "flight",
+        "cost_min": 6800,
+        "cost_max": 11500,
+        "gateway_city": "Trivandrum (TRV)"
+      },
+      "mumbai": {
+        "approx_hours": "2.2h flight + 1.5h drive",
+        "mode": "flight",
+        "cost_min": 8000,
+        "cost_max": 13500,
+        "gateway_city": "Trivandrum (TRV)"
+      },
+      "delhi": {
+        "approx_hours": "3.5h flight + 1.5h drive",
+        "mode": "flight",
+        "cost_min": 10500,
+        "cost_max": 16500,
+        "gateway_city": "Trivandrum (TRV)"
+      }
+    }
+  },
+  {
+    "destination_id": "wayanad",
+    "name": "Wayanad",
+    "state": "Kerala",
+    "region_id": "kerala",
+    "biome_theme": "forest",
+    "map_x": 320.0,
+    "map_y": 814.0,
+    "vibes": [
+      "adventure",
+      "friends",
+      "solo",
+      "offbeat"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Misty Western Ghats peaks, Chembra heart lake, ziplines, bamboo forests, and cozy homestays — classic BLR weekend escape.",
+    "permits_note": "Forest trek slots (e.g., Chembra) capped daily.",
+    "food": {
+      "is_famous": true,
+      "style": "Malabar Spice Trail",
+      "signature_dishes": [
+        "Malabar Parotta",
+        "Bamboo Biryani",
+        "Kattan Chai"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/kerala.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Cool misty mornings."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Dry forest trails."
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm afternoons."
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Pleasant evenings."
+      },
+      "5": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Pre-monsoon showers."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon; watch landslide alerts."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Peak rain; check safety advisories."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Rain & leech season."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush waterfalls clearing up."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Fresh greenery & clear views."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Superb weekend weather."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Best season — misty peaks & campfires!"
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "6–7h overnight",
+        "mode": "bus",
+        "cost_min": 1200,
+        "cost_max": 2200,
+        "gateway_city": "Kalpetta"
+      },
+      "hyderabad": {
+        "approx_hours": "1.2h flight + 6h drive",
+        "mode": "flight",
+        "cost_min": 6500,
+        "cost_max": 10500,
+        "gateway_city": "Kozhikode / Bengaluru"
+      },
+      "mumbai": {
+        "approx_hours": "2h flight + 3h drive",
+        "mode": "flight",
+        "cost_min": 7500,
+        "cost_max": 12000,
+        "gateway_city": "Kozhikode (CCJ)"
+      },
+      "delhi": {
+        "approx_hours": "3h flight + 3h drive",
+        "mode": "flight",
+        "cost_min": 10000,
+        "cost_max": 15500,
+        "gateway_city": "Kozhikode (CCJ)"
+      }
+    }
+  },
+  {
+    "destination_id": "goa",
+    "name": "North & South Goa",
+    "state": "Goa",
+    "region_id": "konkan_goa",
+    "biome_theme": "coast",
+    "map_x": 280.0,
+    "map_y": 692.0,
+    "vibes": [
+      "coast",
+      "friends",
+      "solo"
+    ],
+    "ideal_days_min": 3,
+    "ideal_days_max": 5,
+    "summary": "Beach hostels, scooter rides through Fontainhas lanes, sunset coves in South Goa, and vibrant nightlife up North.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "Goan & Konkani",
+      "signature_dishes": [
+        "Fish Curry Rice",
+        "Bebinca",
+        "Poi & Ros Omelette"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/gokarna.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Pleasant breezes post-NYE."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Sunny perfection."
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warming up."
+      },
+      "4": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Very humid."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Peak humidity & heat."
+      },
+      "6": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Moody monsoon Goa — cheap stays, rough seas."
+      },
+      "7": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Great for waterfalls & cafés, not swimming."
+      },
+      "8": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush green monsoon drives."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Clearing late September."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Shacks return, calm water."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Ideal beach & festival season."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak year-end surge (+30–40% stays)."
+      }
+    },
+    "reachability": {
+      "mumbai": {
+        "approx_hours": "10–12h bus / 1h flight",
+        "mode": "bus/train",
+        "cost_min": 1800,
+        "cost_max": 4200,
+        "gateway_city": "Goa"
+      },
+      "bengaluru": {
+        "approx_hours": "10–12h overnight",
+        "mode": "bus",
+        "cost_min": 2000,
+        "cost_max": 3600,
+        "gateway_city": "Goa"
+      },
+      "hyderabad": {
+        "approx_hours": "1.2h flight / 13h bus",
+        "mode": "bus/train",
+        "cost_min": 2400,
+        "cost_max": 6000,
+        "gateway_city": "Goa"
+      },
+      "delhi": {
+        "approx_hours": "2.5h flight",
+        "mode": "flight",
+        "cost_min": 7500,
+        "cost_max": 13500,
+        "gateway_city": "Goa (GOI/GOX)"
+      }
+    }
+  },
+  {
+    "destination_id": "gokarna",
+    "name": "Gokarna & Honnavar",
+    "state": "Karnataka",
+    "region_id": "konkan_goa",
+    "biome_theme": "coast",
+    "map_x": 294.0,
+    "map_y": 742.0,
+    "vibes": [
+      "coast",
+      "solo",
+      "friends",
+      "adventure"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Beach-trek cliff trails from Belekan to Om Beach, sunset shacks, Honnavar backwaters, and laid-back hostel energy.",
+    "permits_note": null,
+    "food": {
+      "is_famous": true,
+      "style": "Konkani Coastal",
+      "signature_dishes": [
+        "Seafood Thali",
+        "Neer Dosa",
+        "Sol Kadhi"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/gokarna.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Calm seas, crisp beach trek weather."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Dry sunny coastal weekends."
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Getting humid during midday."
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Hot afternoons."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Very humid pre-monsoon."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy rain; beach shacks shut."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Rough Arabian Sea; limited activities."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Peak monsoon coast."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush cliffs, shacks reopen late Sep."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Post-monsoon glow & lively beaches."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Blue skies & bonfire nights."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak season — amazing weather, book early!"
+      }
+    },
+    "reachability": {
+      "bengaluru": {
+        "approx_hours": "9–10h overnight",
+        "mode": "bus",
+        "cost_min": 1600,
+        "cost_max": 2800,
+        "gateway_city": "Gokarna"
+      },
+      "hyderabad": {
+        "approx_hours": "12–13h overnight",
+        "mode": "bus",
+        "cost_min": 2200,
+        "cost_max": 3600,
+        "gateway_city": "Gokarna / Hubballi"
+      },
+      "mumbai": {
+        "approx_hours": "11–13h train/bus",
+        "mode": "bus/train",
+        "cost_min": 1800,
+        "cost_max": 3500,
+        "gateway_city": "Gokarna Road"
+      },
+      "delhi": {
+        "approx_hours": "2.5h flight + 3h drive",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 14000,
+        "gateway_city": "Goa (GOI/GOX)"
+      }
+    }
+  },
+  {
+    "destination_id": "kashmir",
+    "name": "Kashmir Valley",
+    "state": "Jammu & Kashmir",
+    "region_id": "ladakh",
+    "biome_theme": "alpine",
+    "map_x": 324.0,
+    "map_y": 132.0,
+    "vibes": [
+      "peaks",
+      "adventure",
+      "solo",
+      "friends",
+      "road_trip"
+    ],
+    "ideal_days_min": 6,
+    "ideal_days_max": 7,
+    "summary": "Srinagar houseboats, Gulmarg powder slopes, Pahalgam pine rivers, Sonamarg glaciers, and Kashmir Great Lakes treks.",
+    "permits_note": "Standard Indian ID suffices for main valleys.",
+    "food": {
+      "is_famous": true,
+      "style": "Kashmiri Wazwan & Kahwa",
+      "signature_dishes": [
+        "Rogan Josh",
+        "Yakhni Pulao",
+        "Saffron Kahwa"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Peak snow (winter) or lush meadows (summer/autumn)."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Peak snow (winter) or lush meadows (summer/autumn)."
+      },
+      "3": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Quiet shoulder transition."
+      },
+      "4": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Peak snow (winter) or lush meadows (summer/autumn)."
+      },
+      "5": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak snow (winter) or lush meadows (summer/autumn)."
+      },
+      "6": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak snow (winter) or lush meadows (summer/autumn)."
+      },
+      "7": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Quiet shoulder transition."
+      },
+      "8": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Quiet shoulder transition."
+      },
+      "9": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Peak snow (winter) or lush meadows (summer/autumn)."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Peak snow (winter) or lush meadows (summer/autumn)."
+      },
+      "11": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Quiet shoulder transition."
+      },
+      "12": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Quiet shoulder transition."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "1.5h flight",
+        "mode": "flight",
+        "cost_min": 6500,
+        "cost_max": 13500,
+        "gateway_city": "Srinagar (SXR)"
+      },
+      "mumbai": {
+        "approx_hours": "2.8h flight",
+        "mode": "flight",
+        "cost_min": 9500,
+        "cost_max": 17500,
+        "gateway_city": "Srinagar (SXR)"
+      },
+      "bengaluru": {
+        "approx_hours": "3.5h flight",
+        "mode": "flight",
+        "cost_min": 11500,
+        "cost_max": 20000,
+        "gateway_city": "Srinagar (SXR)"
+      },
+      "hyderabad": {
+        "approx_hours": "3.2h flight",
+        "mode": "flight",
+        "cost_min": 10500,
+        "cost_max": 18500,
+        "gateway_city": "Srinagar (SXR)"
+      }
+    }
+  },
+  {
+    "destination_id": "leh",
+    "name": "Leh & Ladakh",
+    "state": "Ladakh",
+    "region_id": "ladakh",
+    "biome_theme": "alpine",
+    "map_x": 392.0,
+    "map_y": 152.0,
+    "vibes": [
+      "peaks",
+      "road_trip",
+      "adventure",
+      "solo",
+      "offbeat"
+    ],
+    "ideal_days_min": 6,
+    "ideal_days_max": 8,
+    "summary": "Bucket-list high-altitude passes, sand dunes in Nubra, electric-blue Pangong Lake, and surreal starry skies at Hanle.",
+    "permits_note": "Inner Line / Environmental permit required for Nubra, Pangong, Hanle & Tso Moriri.",
+    "food": {
+      "is_famous": false,
+      "style": "Ladakhi & Tibetan",
+      "signature_dishes": [
+        "Skyu",
+        "Apricot Jam",
+        "Mutton Momos"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Flight-only winter Ladakh / Chadar trek (-20°C)."
+      },
+      "2": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "High passes closed; extreme cold."
+      },
+      "3": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Winter only."
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Apricot blossom via flight; highways still closed."
+      },
+      "5": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Highways begin clearing late May."
+      },
+      "6": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Iconic road-trip & biking season kicks off."
+      },
+      "7": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Warmest nights; peak crowds at Pangong."
+      },
+      "8": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Great high-altitude weather."
+      },
+      "9": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp air, golden poplars, fewer crowds."
+      },
+      "10": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Chilly nights; passes start closing late Oct."
+      },
+      "11": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Manali–Leh & Zoji La closed."
+      },
+      "12": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Road circuits closed; flight-only extreme winter trips."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "1.5h flight",
+        "mode": "flight",
+        "cost_min": 8000,
+        "cost_max": 16000,
+        "gateway_city": "Leh (IXL)"
+      },
+      "mumbai": {
+        "approx_hours": "4.5h flight",
+        "mode": "flight",
+        "cost_min": 12000,
+        "cost_max": 21000,
+        "gateway_city": "Leh (IXL)"
+      },
+      "bengaluru": {
+        "approx_hours": "5.5h flight",
+        "mode": "flight",
+        "cost_min": 13500,
+        "cost_max": 23000,
+        "gateway_city": "Leh (IXL)"
+      },
+      "hyderabad": {
+        "approx_hours": "5h flight",
+        "mode": "flight",
+        "cost_min": 12500,
+        "cost_max": 21500,
+        "gateway_city": "Leh (IXL)"
+      }
+    }
+  },
+  {
+    "destination_id": "cherrapunji",
+    "name": "Cherrapunji & Nongriat",
+    "state": "Meghalaya",
+    "region_id": "northeast",
+    "biome_theme": "forest",
+    "map_x": 730.0,
+    "map_y": 442.0,
+    "vibes": [
+      "adventure",
+      "peaks",
+      "offbeat",
+      "solo"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Living double-decker root bridges (3,500 steps down!), Wei Sawdong pools, and dramatic Nohkalikai canyon cliffs.",
+    "permits_note": null,
+    "food": {
+      "is_famous": false,
+      "style": "Local Khasi Homestay",
+      "signature_dishes": [
+        "Rice & Smoked Pork",
+        "Tungrymbai"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/meghalaya.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Clear valley views; lighter waterfalls."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Ideal Nongriat root-bridge hike."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Mild & crisp."
+      },
+      "4": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Great blue pools."
+      },
+      "5": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Rains pick up mid-May."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Roaring falls, slippery steps."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Extreme rainfall."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Very wet & misty."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Waterfalls booming, skies parting."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Best combo: strong falls + blue skies!"
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Awesome hiking weather."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Dry crisp trails; chilly 6–8°C nights."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "2.6h flight + 4.5h drive",
+        "mode": "flight",
+        "cost_min": 8800,
+        "cost_max": 15000,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "mumbai": {
+        "approx_hours": "3.2h flight + 4.5h drive",
+        "mode": "flight",
+        "cost_min": 10200,
+        "cost_max": 16800,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + 4.5h drive",
+        "mode": "flight",
+        "cost_min": 9800,
+        "cost_max": 16200,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "hyderabad": {
+        "approx_hours": "2.8h flight + 4.5h drive",
+        "mode": "flight",
+        "cost_min": 9200,
+        "cost_max": 15200,
+        "gateway_city": "Guwahati (GAU)"
+      }
+    }
+  },
+  {
+    "destination_id": "dawki",
+    "name": "Dawki & Shnongpdeng",
+    "state": "Meghalaya",
+    "region_id": "northeast",
+    "biome_theme": "forest",
+    "map_x": 792.0,
+    "map_y": 442.0,
+    "vibes": [
+      "adventure",
+      "offbeat",
+      "friends",
+      "solo"
+    ],
+    "ideal_days_min": 1,
+    "ideal_days_max": 2,
+    "summary": "Glass-clear emerald Umngot River where boats appear to float on air — camping, cliff jumping, and kayaking.",
+    "permits_note": null,
+    "food": {
+      "is_famous": false,
+      "style": "Riverside Camp Meals",
+      "signature_dishes": [
+        "Local Fish Fry",
+        "Maggi & Chai"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/meghalaya.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crystal-clear glass water peaks!"
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Top clarity & camping weather."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Pleasant kayaking."
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Warm afternoons."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Early rain turns water muddy."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Muddy monsoon river."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Water sports paused."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Murky high current."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Slowly clearing."
+      },
+      "10": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Clearing nicely by late Oct."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Transparent turquoise returns!"
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Peak glass-water & riverside camping!"
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "2.6h flight + 5h drive",
+        "mode": "flight",
+        "cost_min": 8800,
+        "cost_max": 15000,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "mumbai": {
+        "approx_hours": "3.2h flight + 5h drive",
+        "mode": "flight",
+        "cost_min": 10200,
+        "cost_max": 16800,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + 5h drive",
+        "mode": "flight",
+        "cost_min": 9800,
+        "cost_max": 16200,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "hyderabad": {
+        "approx_hours": "2.8h flight + 5h drive",
+        "mode": "flight",
+        "cost_min": 9200,
+        "cost_max": 15200,
+        "gateway_city": "Guwahati (GAU)"
+      }
+    }
+  },
+  {
+    "destination_id": "shillong",
+    "name": "Shillong",
+    "state": "Meghalaya",
+    "region_id": "northeast",
+    "biome_theme": "forest",
+    "map_x": 762.0,
+    "map_y": 396.0,
+    "vibes": [
+      "offbeat",
+      "solo",
+      "friends",
+      "road_trip"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "Scotland of the East — indie music cafés, pine-fringed lakes, Laitlum canyons, and launchpad for Meghalaya trails.",
+    "permits_note": "No ILP required for Meghalaya (required if extending into Arunachal/Nagaland).",
+    "food": {
+      "is_famous": true,
+      "style": "Khasi & Northeast Café",
+      "signature_dishes": [
+        "Jadoh",
+        "Dohneiiong",
+        "Smoked Pork Momos"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/meghalaya.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Crisp clear skies, cold nights."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "quiet",
+        "note": "Wonderful road-trip clarity."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Pleasant spring hills."
+      },
+      "4": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Great all-round weather."
+      },
+      "5": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Early showers begin."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Torrential monsoon."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy cloudbursts & fog."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Peak wet season."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Lush waterfalls, rain tapering."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Clear skies return; Cherry Blossom season Nov!"
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Cherry Blossom Festival glow."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp blue skies & cozy cafés!"
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "2.6h flight + 3h drive",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 14500,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "mumbai": {
+        "approx_hours": "3.2h flight + 3h drive",
+        "mode": "flight",
+        "cost_min": 10000,
+        "cost_max": 16500,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + 3h drive",
+        "mode": "flight",
+        "cost_min": 9500,
+        "cost_max": 16000,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "hyderabad": {
+        "approx_hours": "2.8h flight + 3h drive",
+        "mode": "flight",
+        "cost_min": 9000,
+        "cost_max": 15000,
+        "gateway_city": "Guwahati (GAU)"
+      }
+    }
+  },
+  {
+    "destination_id": "tawang",
+    "name": "Tawang & Sela",
+    "state": "Arunachal Pradesh",
+    "region_id": "northeast",
+    "biome_theme": "alpine",
+    "map_x": 808.0,
+    "map_y": 346.0,
+    "vibes": [
+      "peaks",
+      "road_trip",
+      "offbeat",
+      "solo",
+      "adventure"
+    ],
+    "ideal_days_min": 6,
+    "ideal_days_max": 8,
+    "summary": "Snow-draped Eastern Himalayan frontier past Sela Pass (13,700 ft), glacial lakes, monastery views, and wild mountain highways.",
+    "permits_note": "ILP (Inner Line Permit) mandatory for Indian citizens visiting Arunachal Pradesh.",
+    "food": {
+      "is_famous": true,
+      "style": "Monpa & Eastern Himalayan",
+      "signature_dishes": [
+        "Thukpa",
+        "Zan",
+        "Butter Tea"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Cold/snow possible at Sela Pass."
+      },
+      "2": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Cold/snow possible at Sela Pass."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp mountain passes & clear peaks."
+      },
+      "4": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp mountain passes & clear peaks."
+      },
+      "5": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Crisp mountain passes & clear peaks."
+      },
+      "6": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Cold/snow possible at Sela Pass."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon landslides Jul–Sep."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon landslides Jul–Sep."
+      },
+      "9": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Heavy monsoon landslides Jul–Sep."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp mountain passes & clear peaks."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp mountain passes & clear peaks."
+      },
+      "12": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Cold/snow possible at Sela Pass."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "2.6h flight + 12h drive",
+        "mode": "flight",
+        "cost_min": 9500,
+        "cost_max": 16500,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "mumbai": {
+        "approx_hours": "3.2h flight + 12h drive",
+        "mode": "flight",
+        "cost_min": 11000,
+        "cost_max": 18000,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + 12h drive",
+        "mode": "flight",
+        "cost_min": 10500,
+        "cost_max": 17500,
+        "gateway_city": "Guwahati (GAU)"
+      },
+      "hyderabad": {
+        "approx_hours": "2.8h flight + 12h drive",
+        "mode": "flight",
+        "cost_min": 10000,
+        "cost_max": 16500,
+        "gateway_city": "Guwahati (GAU)"
+      }
+    }
+  },
+  {
+    "destination_id": "kedarkantha",
+    "name": "Kedarkantha",
+    "state": "Uttarakhand",
+    "region_id": "uttarakhand",
+    "biome_theme": "alpine",
+    "map_x": 412.0,
+    "map_y": 270.0,
+    "vibes": [
+      "peaks",
+      "adventure",
+      "solo",
+      "friends"
+    ],
+    "ideal_days_min": 5,
+    "ideal_days_max": 6,
+    "summary": "India's most iconic beginner winter snow trek (12,500 ft summit) starting from Sankri village via Dehradun.",
+    "permits_note": "Govind Wildlife Sanctuary trek permit usually bundled by operator.",
+    "food": {
+      "is_famous": false,
+      "style": "Trail Camp Meals",
+      "signature_dishes": [
+        "Garhwali Dal",
+        "Maggi",
+        "Hot Soup"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime knee-deep snow & crisp summit sunrise!"
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime knee-deep snow & crisp summit sunrise!"
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Prime knee-deep snow & crisp summit sunrise!"
+      },
+      "4": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Early/late light snow."
+      },
+      "5": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon/off-season closed May–Oct."
+      },
+      "6": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon/off-season closed May–Oct."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon/off-season closed May–Oct."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon/off-season closed May–Oct."
+      },
+      "9": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon/off-season closed May–Oct."
+      },
+      "10": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Monsoon/off-season closed May–Oct."
+      },
+      "11": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Early/late light snow."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Prime knee-deep snow & crisp summit sunrise!"
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "6h train + 8h drive",
+        "mode": "bus/train",
+        "cost_min": 1800,
+        "cost_max": 3200,
+        "gateway_city": "Dehradun / Sankri"
+      },
+      "mumbai": {
+        "approx_hours": "2.5h flight + 8h drive",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 14000,
+        "gateway_city": "Dehradun (DED)"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + 8h drive",
+        "mode": "flight",
+        "cost_min": 10000,
+        "cost_max": 16000,
+        "gateway_city": "Dehradun (DED)"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight + 8h drive",
+        "mode": "flight",
+        "cost_min": 9000,
+        "cost_max": 14500,
+        "gateway_city": "Dehradun (DED)"
+      }
+    }
+  },
+  {
+    "destination_id": "rishikesh",
+    "name": "Rishikesh & Chopta",
+    "state": "Uttarakhand",
+    "region_id": "uttarakhand",
+    "biome_theme": "forest",
+    "map_x": 442.0,
+    "map_y": 296.0,
+    "vibes": [
+      "adventure",
+      "solo",
+      "friends",
+      "peaks"
+    ],
+    "ideal_days_min": 2,
+    "ideal_days_max": 3,
+    "summary": "White-water Ganga rafting, cliff jumping, riverside camps, and backpacker cafés — easy weekend jump from Delhi.",
+    "permits_note": null,
+    "food": {
+      "is_famous": false,
+      "style": "Café & North Indian",
+      "signature_dishes": [
+        "Aloo Puri",
+        "Smoothie Bowls",
+        "Chai"
+      ]
+    },
+    "postcard_asset": "/assets/postcards/spiti.jpg",
+    "seasons": {
+      "1": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Cold river & nights; snow treks nearby (Chopta/Kedarkantha)."
+      },
+      "2": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Pleasant days & great camping."
+      },
+      "3": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Prime rafting & Holi rush."
+      },
+      "4": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Warm days, exhilarating rafting."
+      },
+      "5": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Hot afternoons, peak rafting weekends."
+      },
+      "6": {
+        "weather_status": "shoulder",
+        "crowd_level": "moderate",
+        "note": "Warm; rafting closes late June for monsoon."
+      },
+      "7": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Rafting closed (Jul–mid Sep); heavy rain."
+      },
+      "8": {
+        "weather_status": "off",
+        "crowd_level": "quiet",
+        "note": "Rafting closed; river swells."
+      },
+      "9": {
+        "weather_status": "shoulder",
+        "crowd_level": "quiet",
+        "note": "Rafting reopens mid-to-late September."
+      },
+      "10": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Ideal river & café weather."
+      },
+      "11": {
+        "weather_status": "peak",
+        "crowd_level": "moderate",
+        "note": "Crisp evenings by the bonfire."
+      },
+      "12": {
+        "weather_status": "peak",
+        "crowd_level": "packed",
+        "note": "Great sunny afternoons; cold camp nights."
+      }
+    },
+    "reachability": {
+      "delhi": {
+        "approx_hours": "5–7h bus/train",
+        "mode": "bus/train",
+        "cost_min": 800,
+        "cost_max": 1800,
+        "gateway_city": "Rishikesh / Haridwar"
+      },
+      "mumbai": {
+        "approx_hours": "2.5h flight + 1h cab",
+        "mode": "flight",
+        "cost_min": 8000,
+        "cost_max": 12500,
+        "gateway_city": "Dehradun (DED)"
+      },
+      "bengaluru": {
+        "approx_hours": "3h flight + 1h cab",
+        "mode": "flight",
+        "cost_min": 9500,
+        "cost_max": 15000,
+        "gateway_city": "Dehradun (DED)"
+      },
+      "hyderabad": {
+        "approx_hours": "2.5h flight + 1h cab",
+        "mode": "flight",
+        "cost_min": 8500,
+        "cost_max": 13500,
+        "gateway_city": "Dehradun (DED)"
+      }
+    }
+  }
+]

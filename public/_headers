@@ -1,0 +1,20 @@
+# Cloudflare Pages caching & security headers for Wayfarer's Atlas
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+
+# Static images & hashed bundles — fast repeat visits
+/assets/*
+  Cache-Control: public, max-age=2592000
+
+# Live exported trip data & service worker — pick up manual refreshes within 5 min
+/data/*
+  Cache-Control: public, max-age=300, must-revalidate
+
+/sw.js
+  Cache-Control: public, max-age=300, must-revalidate
+
+/manifest.webmanifest
+  Cache-Control: public, max-age=3600

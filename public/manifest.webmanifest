@@ -1,0 +1,16 @@
+{
+  "name": "Wayfarer's Atlas",
+  "short_name": "Wayfarer's",
+  "description": "Interactive pixel-art India map for 20s/30s solo & friends group trips.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#45B6C9",
+  "theme_color": "#1C3144",
+  "icons": [
+    {
+      "src": "/assets/compass-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+[
+  {
+    "advisory_id": "rss-konkan_goa-c616f81419",
+    "category": "storm",
+    "severity": "watch",
+    "title": "Weather tomorrow, December 25: Heavy rain, snowfall and hailstorm alert in several states; check IMD forec - The Economi",
+    "summary": "Flagged via regional disruption feed for konkan_goa. Verify directly via linked news source.",
+    "affected_regions": [
+      "konkan_goa"
+    ],
+    "affected_destinations": [
+      "goa",
+      "gokarna"
+    ],
+    "source_name": "The Economic Times",
+    "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQckNldWZCNF9Ed2UwUWd3c21OdkNIVkNfSFZWTHRUY3FTOUdKZ1Q5VGpqMFExdWVXb0xtTGhPTWtKUTdGa3RFclFqemRMUG1pMVhnM2luNTNBeUZ0aFA2QUNrVWY1R2phV0duQXc1SFZkS1d6OXBueXlISE16bkMwUUhzV29qRjBPTkhxcFROZUwzMFRMLW5pcmw0NGh6UUJ4aXNLTG9WeVZVdlRnaXh4cXRUUXBZRk9uOUpTLTNzbExYd1pzWWx1Yl9qajlzdkhLbmlFY1pEVllIVWFyTHhzM3ZLejhKcFdvdmxFSzk2RHNZLTJRb3JWQjZGUWI1ckJQRVg0TkhkdXFaZ2J4Yllz0gGUAkFVX3lxTFBmc1V1bE1Oa2NRUUdiRkFwUkxhODY4N1VJcVhtR216OUJaSzNzMTNrVEpTdlRtT0Zsc0c1UU5fd1ZGZkJ0aFNHUU1KNFFvUWdWMVlxRm85NEVFcDJLWmo2RmZvQlNzdEVwc3lLSDZtZndsOUxOVHNTRU1iN0dpMDQtd1lYQjRjTzVaTnh0TmtOYkkteFVHWW1tbkJfd1BiVDJOUjUtUDVVX3VacmdRZWlhUTFSYnRReXpQYjcyZkxnNEItNldkZHhFVHVsMENZT3piVEFzd3JTM2JhMnVvT2t2WjVEaUxmVFcwSHdtSEViVGJmbEZUVjJVNW1SeHVmeFNVNl9wdWZjWk5kVm9VUTNabl8wSw?oc=5",
+    "observed_at": "2026-12-24T16:42:54Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "medium"
+  },
+  {
+    "advisory_id": "rss-kerala-0b2511bf21",
+    "category": "landslide",
+    "severity": "watch",
+    "title": "Nine tourists escape miraculously as massive boulder falls on trekking jeep in Munnar - Onmanorama",
+    "summary": "Flagged via regional disruption feed for kerala. Verify directly via linked news source.",
+    "affected_regions": [
+      "kerala"
+    ],
+    "affected_destinations": [
+      "wayanad",
+      "munnar",
+      "alleppey",
+      "varkala"
+    ],
+    "source_name": "Onmanorama",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ21YRVNUV1drcVRSRTlweTg1ZmtGMGJaN3Q1b3Z1MUhxNFgtQmVHTVpFY1N5bGpHY0hKRzk2c3plQV93NjVOa2NxZDRtLUFoY1MzVUY2LVhBRURaZWZqZXo1ZUlCbGtmWTJNVHRza3BBN0JxNFNsWDA4XzZRQ2RLOGVGVnZxdHgwamVucnhWQXdyVmM?oc=5",
+    "observed_at": "2026-12-24T16:42:53Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "medium"
+  },
+  {
+    "advisory_id": "adv-meghalaya-dawki-watch",
+    "category": "storm",
+    "severity": "watch",
+    "title": "Sample Watch: Clear-Water Peak at Dawki, Chilly Nights",
+    "summary": "Demonstrates low-severity watch banner styling. Night temps dip near 6–8°C in Cherrapunji campsites — pack layers.",
+    "affected_regions": [
+      "northeast"
+    ],
+    "affected_destinations": [
+      "dawki",
+      "cherrapunji"
+    ],
+    "source_name": "Sample Open-Meteo Alert",
+    "source_url": "https://open-meteo.com",
+    "observed_at": "2026-12-24T04:00:00Z",
+    "expires_at": "2027-01-15T00:00:00Z",
+    "confidence": "medium",
+    "active_months": [
+      12,
+      1
+    ]
+  },
+  {
+    "advisory_id": "rss-ladakh-bb0434aa95",
+    "category": "landslide",
+    "severity": "warning",
+    "title": "Landslides, avalanche warning issued, many hilly roads closed - Daily Excelsior",
+    "summary": "Flagged via regional disruption feed for ladakh. Verify directly via linked news source.",
+    "affected_regions": [
+      "ladakh"
+    ],
+    "affected_destinations": [
+      "leh"
+    ],
+    "source_name": "Daily Excelsior",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNakVCYWVyMTV0akxqTmpYMXpUZlBPNnZzRlNBaldkdXUyOVk0bHp6QUtpQXljaVJCZEZ2ZXJBNVVmWUVYaHBvOU1pZnA4YWdMS3BXdUpmaTF6Y1ZjRTJmbl9LUk5fTTBMaFZRTDdJRUJkdDZhekUweHFLdDMwZklKcGRFcF9sUFRKS0RQTFFLMzFMMFpkeUHSAZoBQVVfeXFMT0tLempfc0xrOXdWeW5heEw0WURTS1FWUnQwQ1F5ZmtGWlY3YlJpN3A3X05vdXhrQjlvVkxmNHFGSjhuendHS3p2NHVfSEZuNXExa3FhblpCSDVpS0lPSW5HVDFVd3BqX2VRT2tJOWVOQ0w2Smp5Zlk2N0d2MkVoZlAtUFNGdjdGU0hEenhER0pUUV9ad19kZXhzUQ?oc=5",
+    "observed_at": "2026-12-24T16:42:53Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "medium"
+  },
+  {
+    "advisory_id": "rss-himachal-9aa86dfe04",
+    "category": "earthquake",
+    "severity": "warning",
+    "title": "Natural disasters of 2026: A year of earthquakes, floods and cyclones - Business Standard",
+    "summary": "Flagged via regional disruption feed for himachal. Verify directly via linked news source.",
+    "affected_regions": [
+      "himachal"
+    ],
+    "affected_destinations": [
+      "spiti",
+      "manali",
+      "kasol",
+      "bir"
+    ],
+    "source_name": "Business Standard",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa24yZk10SmpUUTRzOHFia1pvSVhUT1F5RFllcDNjak5nUUZhLTdBU3A5N1RiQkkzSElxSHZ0ZkQ2QXEwTFF3a01kSGplY3lnbkJHUnNCejBSS3JDM3dPWWk5c1Z4VGJ5N3JUY2FkVDRrMERna09qcHp1NkVOR1g1WFE3TUFaT3o4bHQtNWNOc3o3LXpmUnRacXh3S1J0aTNQejBudmFBT3lKdmFjaEU4eXBCRTl0dlU4eWVpNnpOTVFoN2Z3M0JzNHBFdmLSAdIBQVVfeXFMUDBmMXVjOXlIcjlOclMzVHc4anRHYk1xVjZGN1RzWmp5aFlnR2wzZ3RGcFhWZWF1M29DTmFOMnQ0V3JtR0JqVkoxckh1VWNRZmc4WjZhZlNmNEpOUk10eXoyTG9aU3RPVDdzeDRRRVppU3AxQW4weGdna0IxTkN2ZUdyTHJSanpGTWtGWVUwdDRnMzZCdHVXU2N6aVUzMWRsOTZUYW1rNWF2ckZiWGplVG1EUmlJYzdPbmlUbWFkQUdYclJOYWJ2ZVVlUDNjRVZETWx3?oc=5",
+    "observed_at": "2026-12-24T16:42:52Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "medium"
+  },
+  {
+    "advisory_id": "adv-himachal-snow-sample",
+    "category": "roadblock",
+    "severity": "warning",
+    "title": "Kunzum Pass & Chandratal Closed for Winter",
+    "summary": "Seasonal snow closure on Manali–Kaza high-altitude highway. Only Winter Spiti routes via Shimla operate until late May.",
+    "affected_regions": [
+      "himachal"
+    ],
+    "affected_destinations": [
+      "spiti",
+      "manali"
+    ],
+    "source_name": "Sample Feed (BRO / Google News RSS)",
+    "source_url": "https://news.google.com",
+    "observed_at": "2026-12-23T08:00:00Z",
+    "expires_at": "2027-05-15T00:00:00Z",
+    "confidence": "high",
+    "active_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "advisory_id": "rss-andaman-cbb3615ea0",
+    "category": "storm",
+    "severity": "advisory",
+    "title": "New Cyclone Likely to Form in Bay of Bengal: Tamil Nadu May Experience Dry Weather Next Week - LiveChennai",
+    "summary": "Flagged via regional disruption feed for andaman. Verify directly via linked news source.",
+    "affected_regions": [
+      "andaman"
+    ],
+    "affected_destinations": [
+      "port_blair",
+      "havelock",
+      "neil"
+    ],
+    "source_name": "LiveChennai",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TQXVhVDR0Ynd0anZoTTVwMm8xTG9KVXJMaFMxbGhoUW5KZVBxQnVMeVJHMUFfUGRVUkhYU2JPLWktS3Bwa045WE5WR2M3aF9vZExOa3prZFdZRVAtdkMxbUdkRFp4UlBrOURQMmtDX3hKWTg?oc=5",
+    "observed_at": "2026-12-24T16:42:54Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "medium"
+  },
+  {
+    "advisory_id": "rss-konkan_goa-fae9cbe249",
+    "category": "storm",
+    "severity": "advisory",
+    "title": "IMD Dedicates Cyclone Warning and Marine Weather Services Decision Support System to the Nation on 12th October, 2026 - ",
+    "summary": "Flagged via regional disruption feed for konkan_goa. Verify directly via linked news source.",
+    "affected_regions": [
+      "konkan_goa"
+    ],
+    "affected_destinations": [
+      "goa",
+      "gokarna"
+    ],
+    "source_name": "Press Information Bureau",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CazEySnFBUWl4cDNBVXBtdElYb1ZfTlVfTnF2NTRWMVpmeGkyRkdjZGRWNW9jcnk5WTNiSWhDOC1rMHVPMi1uSzRxa2RydG1NaEowMjE5RnZ2T0ktakVMUGVvQWpWQmd4TjE5V0RIb1N5aTZkaGVKbzMxRTQ?oc=5",
+    "observed_at": "2026-12-24T16:42:54Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "medium"
+  },
+  {
+    "advisory_id": "rss-himachal-73357cd47b",
+    "category": "storm",
+    "severity": "advisory",
+    "title": "Himachal Pradesh moves towards integrated multi-hazard early warning system, experts gather in Shimla - ANI News",
+    "summary": "Flagged via regional disruption feed for himachal. Verify directly via linked news source.",
+    "affected_regions": [
+      "himachal"
+    ],
+    "affected_destinations": [
+      "spiti",
+      "manali",
+      "kasol",
+      "bir"
+    ],
+    "source_name": "ANI News",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQV01jNEVUc2k2M0d3UG1PNVpjRVQxckZKWjRvU01nbmJxcVVtZlQzS3poblUzbkVtRkFOVmZFQVdQZzB1Q00wWndOUFpBM2ZoLXVpMzBCejR1cUo1OTJRUFFnNWpJVDRUclRTWTVMMjFmTVBaQTlmUE1URkdUUGw2N0NHZERBSDVUbVhHaUI4d09DaGQ4bVJjOHVDbDNlQmRIYkE4a2d1U2tpeEtXQXNtOTRjU2JUbDhWRHl1aURJTkVjeXJCWUZfamRKX3FTT19TWEd5SWl5aVk4R3FlVTVEMWVmSnl6WGN1UTVwelVDR1hCelhJc1dsZA?oc=5",
+    "observed_at": "2026-12-24T16:42:52Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "medium"
+  },
+  {
+    "advisory_id": "usgs-us7000u89s",
+    "category": "earthquake",
+    "severity": "advisory",
+    "title": "M 4.8 - 15 km NNE of Netrakona, Bangladesh",
+    "summary": "Detected M4.8 seismic event in the India region. Check local travel updates before departing.",
+    "affected_regions": [],
+    "affected_destinations": [],
+    "source_name": "USGS Earthquake API",
+    "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s",
+    "observed_at": "2026-12-24T05:23:15Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "high"
+  },
+  {
+    "advisory_id": "usgs-us7000u77a",
+    "category": "earthquake",
+    "severity": "advisory",
+    "title": "M 4.9 - 17 km WSW of Charikar, Afghanistan",
+    "summary": "Detected M4.9 seismic event in the India region. Check local travel updates before departing.",
+    "affected_regions": [],
+    "affected_destinations": [],
+    "source_name": "USGS Earthquake API",
+    "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
+    "observed_at": "2026-12-18T23:21:32Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "high"
+  },
+  {
+    "advisory_id": "usgs-us7000u5je",
+    "category": "earthquake",
+    "severity": "advisory",
+    "title": "M 4.8 - 16 km ESE of Shi Yomi, India",
+    "summary": "Detected M4.8 seismic event in the India region. Check local travel updates before departing.",
+    "affected_regions": [],
+    "affected_destinations": [],
+    "source_name": "USGS Earthquake API",
+    "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
+    "observed_at": "2026-12-11T05:46:54Z",
+    "expires_at": "2026-12-31T16:42:50Z",
+    "confidence": "high"
+  }
+]
