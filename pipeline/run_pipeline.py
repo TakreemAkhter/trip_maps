@@ -15,6 +15,7 @@ import sys
 
 from .advisories import fetch_and_store_advisories
 from .alerts import clear_latest_alert, emit_failure_alert
+from .backfill_stops import backfill_trip_stops
 from .config import GEMINI_API_KEY
 from .db import connect
 from .dedup import deduplicate_trips
@@ -81,6 +82,10 @@ def main() -> int:
         if args.mode in ("deep",):
             stats = deep_scrape_trip_pages(con, max_pages=args.max_pages)
             print(f"[OK] deep       -> {stats}")
+
+        if args.mode in ("dedup", "ingest", "deep", "all"):
+            bf = backfill_trip_stops(con)
+            print(f"[OK] backfill   -> {bf}")
 
         if args.mode in ("advisories", "all"):
             stats = fetch_and_store_advisories(con)

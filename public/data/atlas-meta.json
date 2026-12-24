@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "data_mode": "live",
-  "generated_at": "2026-12-24T18:25:06Z",
+  "generated_at": "2026-12-24T20:23:49Z",
   "disclaimer": "Generated from local DuckDB Gold warehouse (Wayfarer's Atlas pipeline). Verify final prices/batches on operator websites.",
   "hubs": [
     {

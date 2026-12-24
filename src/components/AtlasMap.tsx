@@ -113,6 +113,15 @@ export const AtlasMap: React.FC<AtlasMapProps> = ({
   const [hoveredRegionId, setHoveredRegionId] = useState<string | null>(null);
   const [activatedTiles, setActivatedTiles] = useState<string[]>([]);
   const dragRef = useRef<{ startX: number; startY: number; camX: number; camY: number; moved: boolean } | null>(null);
+  const pointersRef = useRef<Map<number, { x: number; y: number }>>(new Map());
+  const pinchRef = useRef<{
+    dist: number;
+    cam: Camera;
+    worldMidX: number;
+    worldMidY: number;
+  } | null>(null);
+  const cameraRef = useRef<Camera>(DEFAULT_CAMERA);
+  cameraRef.current = camera;
 
   // Measure viewport and gently keep India framed across desktop <-> mobile resizes
   const prevWidthRef = useRef<number>(960);
@@ -185,13 +194,61 @@ export const AtlasMap: React.FC<AtlasMapProps> = ({
     setCamera((prev) => clampCamera({ ...prev, zoom: prev.zoom * factor }));
   };
 
+  const beginPinch = useCallback(() => {
+    const pts = Array.from(pointersRef.current.values());
+    if (pts.length < 2 || !viewportRef.current) return;
+    const rect = viewportRef.current.getBoundingClientRect();
+    const [a, b] = pts;
+    const dist = Math.hypot(b.x - a.x, b.y - a.y);
+    if (dist < 1) return;
+    const midX = (a.x + b.x) / 2 - rect.left;
+    const midY = (a.y + b.y) / 2 - rect.top;
+    const cam = cameraRef.current;
+    const scale = baseScale * cam.zoom;
+    pinchRef.current = {
+      dist,
+      cam,
+      worldMidX: cam.x + (midX - viewportSize.w / 2) / scale,
+      worldMidY: cam.y + (midY - viewportSize.h / 2) / scale,
+    };
+    dragRef.current = null;
+    setIsDragging(true);
+  }, [baseScale, viewportSize.w, viewportSize.h]);
+
   const handlePointerDown = (e: React.PointerEvent) => {
-    if ((e.target as HTMLElement).closest('button, a, .no-pan')) return;
+    const isInteractive = Boolean((e.target as HTMLElement).closest('button, a, .no-pan'));
+    // Always track touch pointers so 2-finger pinch works even if a finger lands on a pin
+    if (e.pointerType === 'touch') {
+      pointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pointersRef.current.size >= 2) {
+        beginPinch();
+        return;
+      }
+      if (isInteractive) return;
+      const cam = cameraRef.current;
+      dragRef.current = {
+        startX: e.clientX,
+        startY: e.clientY,
+        camX: cam.x,
+        camY: cam.y,
+        moved: false,
+      };
+      setIsDragging(true);
+      try {
+        (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+      } catch {
+        // Ignore capture errors on unsupported synthetic events
+      }
+      return;
+    }
+
+    if (isInteractive) return;
+    const cam = cameraRef.current;
     dragRef.current = {
       startX: e.clientX,
       startY: e.clientY,
-      camX: camera.x,
-      camY: camera.y,
+      camX: cam.x,
+      camY: cam.y,
       moved: false,
     };
     setIsDragging(true);
@@ -199,20 +256,65 @@ export const AtlasMap: React.FC<AtlasMapProps> = ({
   };
 
   const handlePointerMove = (e: React.PointerEvent) => {
+    if (e.pointerType === 'touch' && pointersRef.current.has(e.pointerId)) {
+      pointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pointersRef.current.size >= 2 && viewportRef.current) {
+        if (!pinchRef.current) {
+          beginPinch();
+          return;
+        }
+        const pts = Array.from(pointersRef.current.values());
+        const [a, b] = pts;
+        const currDist = Math.hypot(b.x - a.x, b.y - a.y);
+        if (currDist < 1) return;
+        const rect = viewportRef.current.getBoundingClientRect();
+        const currMidX = (a.x + b.x) / 2 - rect.left;
+        const currMidY = (a.y + b.y) / 2 - rect.top;
+        const pinch = pinchRef.current;
+        const nextZoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, pinch.cam.zoom * (currDist / pinch.dist)));
+        const nextScale = baseScale * nextZoom;
+        const nextX = pinch.worldMidX - (currMidX - viewportSize.w / 2) / nextScale;
+        const nextY = pinch.worldMidY - (currMidY - viewportSize.h / 2) / nextScale;
+        setCamera(clampCamera({ x: nextX, y: nextY, zoom: nextZoom }));
+        return;
+      }
+    }
+
     if (!dragRef.current) return;
     const dx = e.clientX - dragRef.current.startX;
     const dy = e.clientY - dragRef.current.startY;
     if (Math.hypot(dx, dy) > 4) dragRef.current.moved = true;
+    const cam = cameraRef.current;
     setCamera(
       clampCamera({
         x: dragRef.current.camX - dx / effectiveScale,
         y: dragRef.current.camY - dy / effectiveScale,
-        zoom: camera.zoom,
+        zoom: cam.zoom,
       })
     );
   };
 
-  const handlePointerUp = () => {
+  const handlePointerUp = (e: React.PointerEvent) => {
+    pointersRef.current.delete(e.pointerId);
+    if (pointersRef.current.size >= 2) {
+      beginPinch();
+      return;
+    }
+    pinchRef.current = null;
+    if (pointersRef.current.size === 1) {
+      // Smooth handoff back to 1-finger pan without jumping
+      const [remaining] = Array.from(pointersRef.current.values());
+      const cam = cameraRef.current;
+      dragRef.current = {
+        startX: remaining.x,
+        startY: remaining.y,
+        camX: cam.x,
+        camY: cam.y,
+        moved: true,
+      };
+      setIsDragging(true);
+      return;
+    }
     dragRef.current = null;
     setIsDragging(false);
   };
@@ -401,6 +503,7 @@ export const AtlasMap: React.FC<AtlasMapProps> = ({
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
       onPointerCancel={handlePointerUp}
+      onLostPointerCapture={handlePointerUp}
       role="region"
       aria-label="Interactive pixel-art map of India"
     >

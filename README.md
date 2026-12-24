@@ -1,5 +1,7 @@
 # Wayfarer's Atlas
 
+**Live site:** https://trip-maps.akhtertakreem.workers.dev · **Architecture deep-dive:** [ARCHITECTURE.md](./ARCHITECTURE.md)
+
 A **destination-first interactive map of India** for solo travelers and friend groups in their 20s and early 30s — built with a sunlit GBA/DS pixel-art overworld, zero backend servers, and an offline **DuckDB + Gemini** Medallion-lite data pipeline.
 
 Instead of Googling scattered operator sites (ZoTrips/Zostel, JustWravel, Capture A Trip, ChaloHoppo, NammaTrip, etc.) and comparing apples to oranges, you search **by place on the map**, check season/crowd/disruption signals, compare true estimated costs (+5% GST, sharing tier, and reachability from your city), and inspect full day-by-day itineraries side by side.
@@ -97,7 +99,7 @@ What makes this more than a static map demo:
 │   ├── dedup.py            # Pan-India overlapping circuit deduplicator
 │   ├── schemas.py          # Pydantic schemas & code-first coercion
 │   ├── export.py           # DuckDB -> public/data/*.json exporter
-│   └── test_data_quality.py # 7-point automated DQ gate
+│   └── test_data_quality.py # 9-point automated DQ gate
 ├── data/
 │   └── operators_catalog.json  # Curated catalog of 24 Indian group-trip operators
 └── scripts/
@@ -185,7 +187,7 @@ git push origin main
 3. Configure:
    - **Build command:** `npm run ci`
    - **Deploy command:** `npx wrangler deploy` *(reads `wrangler.jsonc`, which serves `./dist` as static assets)*
-   - **Preview command:** *(leave blank)*
+   - **Preview command:** `npx wrangler preview` *(satisfies the form; stays unused while Preview builds is OFF)*
    - **Environment variables:** *(none needed — Gemini runs strictly offline)*
 4. Deploy. Every push to `main` validates data, builds, and updates your live `*.workers.dev` HTTPS PWA automatically. *(And `public/_headers` is honored automatically for 30-day asset caching and 5-minute JSON freshness.)*
 
@@ -197,4 +199,4 @@ git push origin main
 - **10** zoomable regions with coordinate-matched high-res LOD tiles
 - **28** curated destinations across mainland India & Andaman Islands
 - **24** cataloged operators (`16` active in latest static-HTML pass)
-- **129** deduplicated solo/friends trips · **12** regional disruption advisories
+- **133** deduplicated solo/friends trips · **12** regional disruption advisories

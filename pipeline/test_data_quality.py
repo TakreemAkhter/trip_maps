@@ -20,6 +20,7 @@ import re
 import sys
 from pathlib import Path
 
+from .backfill_stops import find_mentioned_destinations
 from .config import DB_PATH, RAW_DIR, is_temple_pilgrimage, passes_audience_gate
 from .db import connect
 
@@ -175,6 +176,33 @@ def run_checks() -> int:
         ).fetchall()
         if no_stop_trips:
             errors.append(f"Trips with zero stops: {no_stop_trips}")
+
+        # CHECK 8: Zero-trip / orphan destination pins rendered on the map
+        valid_dests = {r[0] for r in con.execute("SELECT destination_id FROM destinations").fetchall()}
+        dest_counts = dict(
+            con.execute(
+                """
+                SELECT d.destination_id, COUNT(DISTINCT t.trip_id) AS cnt
+                FROM destinations d
+                LEFT JOIN trip_stops ts ON ts.destination_id = d.destination_id
+                LEFT JOIN trips t ON t.trip_id = ts.trip_id AND t.audience_pass = TRUE AND t.is_temple_pilgrimage = FALSE
+                GROUP BY d.destination_id
+                """
+            ).fetchall()
+        )
+        zero_trip_dests = sorted(did for did, cnt in dest_counts.items() if cnt == 0)
+        if zero_trip_dests:
+            errors.append(f"ZERO-TRIP MAP PINS (no standalone or circuit trips linked): {zero_trip_dests}")
+
+        # CHECK 9: Missing trip_stops links (trip title/itinerary mentions a known map pin not in trip_stops)
+        for tid, title, _url, _days, _nights, _t, _a, _sn, _pk, _hl, _et, _pt, itin_json in rows:
+            curr_stops = set(stops_by_trip.get(tid, []))
+            mentioned = [did for _, did in find_mentioned_destinations(title, itin_json, valid_dests)]
+            missing = [did for did in mentioned if did not in curr_stops]
+            if missing:
+                errors.append(
+                    f"{tid} ('{title}'): UNLINKED STOP(S) {missing} mentioned in title/itinerary but missing from trip_stops {sorted(curr_stops)}"
+                )
 
         meta_files = sorted(Path(RAW_DIR).glob("*/????-??-??/homepage_meta.json"))
         gemini_ok = 0

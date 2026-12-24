@@ -255,13 +255,23 @@
     "title": "Himachal Short Circuit 4N 5D",
     "days": 5,
     "nights": 4,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
         "destination_id": "manali",
         "stop_order": 1,
-        "nights_at_stop": 4
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "kasol",
+        "stop_order": 2,
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "jibhi_tirthan",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "major_hub",
@@ -368,13 +378,23 @@
     "title": "Himachal short circuit Xmas & New Year",
     "days": 5,
     "nights": 4,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
         "destination_id": "manali",
         "stop_order": 1,
-        "nights_at_stop": 4
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "kasol",
+        "stop_order": 2,
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "jibhi_tirthan",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "major_hub",
@@ -940,13 +960,23 @@
     "title": "Meghalaya Backpacking - 6 Days Road Trip",
     "days": 6,
     "nights": 5,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
         "destination_id": "shillong",
         "stop_order": 1,
-        "nights_at_stop": 5
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "cherrapunji",
+        "stop_order": 2,
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "dawki",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "gateway_city",
@@ -2202,6 +2232,86 @@
     "scraped_at": "2026-12-24T18:03:29Z"
   },
   {
+    "trip_id": "live-deyor-2n-3d-in-udaipur-an-epic-adventure-in-the-city-o",
+    "trip_key": "live-deyor-2n-3d-in-udaipur-an-epic-adventure-in-the-city-o",
+    "operator_id": "deyor",
+    "source_url": "https://www.deyor.in/tours/2n-3d-in-udaipur-an-epic-adventure-in-the-city-of-lakes-143038",
+    "title": "2N|3D in Udaipur: An Epic Adventure in the City of Lakes",
+    "days": 3,
+    "nights": 2,
+    "trip_scope": "single_spot",
+    "edition_label": null,
+    "stops": [
+      {
+        "destination_id": "udaipur",
+        "stop_order": 1,
+        "nights_at_stop": 1
+      }
+    ],
+    "start_type": "gateway_city",
+    "start_location_id": "udaipur",
+    "start_location_name": "Udaipur",
+    "pickup_note": "Udaipur, Rajasthan, India",
+    "headline_price": 8900,
+    "sharing_tier": "Double/Triple Sharing",
+    "gst_included": false,
+    "est_total_price": 9345,
+    "price_changed_delta": null,
+    "group_size_min": 10,
+    "group_size_max": 16,
+    "meals_summary": "Daily Breakfast & Dinner as mentioned",
+    "inclusions": [
+      "Daily Breakfast & Dinner as mentioned",
+      "Accommodation as per requirement",
+      "Sightseeing as per tour itinerary",
+      "Driver's allowance, Road tax and Fuel charges",
+      "Airport Pick and Drop at the time of arrival/departure"
+    ],
+    "exclusions": [
+      "All kinds of personal expenses such as tips, laundry, telephone bills and beverages and camera fees",
+      "Any other thing which is not mentioned in inclusions",
+      "Any other services not specified in the Column \"Inclusions\"",
+      "Extra activities",
+      "5% GST",
+      "Anything not in inclusions is excluded"
+    ],
+    "transit_summary": "Start: Udaipur",
+    "vibes": [
+      "friends",
+      "solo",
+      "offbeat"
+    ],
+    "style_sprite": "camp",
+    "active_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and Unveiling Udaipur’s Secrets",
+        "summary": "Arrive in Udaipur, check in, visit Sahelion-ki-Bari garden, unwind at Fateh Sagar Lake, and explore the Under the Sun Aquarium in the evening."
+      },
+      {
+        "day": 2,
+        "title": "A Journey Through Udaipur’s Majestic Heritage",
+        "summary": "Visit the grand City Palace and Crystal Gallery, enjoy a scenic boat ride on Lake Pichola, and stroll through local markets."
+      },
+      {
+        "day": 3,
+        "title": "Farewell to Udaipur",
+        "summary": "Check out from the hotel and get transferred to the airport or railway station for your journey home."
+      }
+    ],
+    "next_batches": [],
+    "review_signal": null,
+    "scraped_at": "2026-12-24T20:23:45Z"
+  },
+  {
     "trip_id": "live-deyor-frozen-spiti-valley-7d",
     "trip_key": "live-deyor-frozen-spiti-valley-7d",
     "operator_id": "deyor",
@@ -2426,13 +2536,23 @@
     "title": "Manali To Srinagar Expedition with Gombo Ranjan",
     "days": 12,
     "nights": 11,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
         "destination_id": "manali",
         "stop_order": 1,
-        "nights_at_stop": 11
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "kashmir",
+        "stop_order": 2,
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "leh",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "gateway_city",
@@ -2595,13 +2715,23 @@
     "title": "Meghalaya With Kaziranga Road Trip",
     "days": 7,
     "nights": 6,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
         "destination_id": "shillong",
         "stop_order": 1,
-        "nights_at_stop": 6
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "dawki",
+        "stop_order": 2,
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "cherrapunji",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "gateway_city",
@@ -2716,6 +2846,191 @@
     "scraped_at": "2026-12-24T18:03:53Z"
   },
   {
+    "trip_id": "live-deyor-palaces-to-peaks-a-3n-4d-udaipur-mount-abu-journ",
+    "trip_key": "live-deyor-palaces-to-peaks-a-3n-4d-udaipur-mount-abu-journ",
+    "operator_id": "deyor",
+    "source_url": "https://www.deyor.in/tours/palaces-to-peaks-a-3n-4d-udaipur-mount-abu-journey-143045",
+    "title": "Palaces to Peaks: A 3N|4D Udaipur & Mount Abu Journey",
+    "days": 4,
+    "nights": 3,
+    "trip_scope": "single_spot",
+    "edition_label": null,
+    "stops": [
+      {
+        "destination_id": "udaipur",
+        "stop_order": 1,
+        "nights_at_stop": 1
+      }
+    ],
+    "start_type": "gateway_city",
+    "start_location_id": "udaipur",
+    "start_location_name": "Udaipur",
+    "pickup_note": "Udaipur, Rajasthan, India",
+    "headline_price": 13850,
+    "sharing_tier": "Double/Triple Sharing",
+    "gst_included": false,
+    "est_total_price": 14542,
+    "price_changed_delta": null,
+    "group_size_min": 10,
+    "group_size_max": 16,
+    "meals_summary": "Daily Breakfast & Dinner as mentioned",
+    "inclusions": [
+      "Daily Breakfast & Dinner as mentioned",
+      "Accommodation as per requirement",
+      "Sightseeing as per tour itinerary",
+      "Driver's allowance, Road tax and Fuel charges",
+      "Airport Pick and Drop at the time of arrival/departure"
+    ],
+    "exclusions": [
+      "All kinds of personal expenses such as tips, laundry, telephone bills and beverages and camera fees",
+      "Any other thing which is not mentioned in inclusions",
+      "Any other services not specified in the Column \"Inclusions\"",
+      "Extra activities",
+      "5% GST",
+      "Anything not in inclusions is excluded"
+    ],
+    "transit_summary": "Start: Udaipur",
+    "vibes": [
+      "friends",
+      "solo",
+      "offbeat"
+    ],
+    "style_sprite": "camp",
+    "active_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival in Udaipur | Udaipur Sightseeing Tour",
+        "summary": "Arrive in Udaipur and transfer to hotel. Visit Sahelion-ki-Bari garden, Fateh Sagar Lake, and Under the Sun Aquarium. Overnight stay at the hotel."
+      },
+      {
+        "day": 2,
+        "title": "Udaipur Local Sightseeing | Explore the City of Lakes and Palaces",
+        "summary": "Visit the City Palace and Crystal Gallery, enjoy a boat ride on Lake Pichola, stroll through local markets, and optionally visit the Monsoon Palace. Overnight stay at the hotel."
+      },
+      {
+        "day": 3,
+        "title": "Arrival in Mount Abu | Mount Abu Sightseeing Tour",
+        "summary": "Drive to Mount Abu, check-in at the hotel, and visit Guru Shikhar peak and the Dilwara Jain Temples. Overnight stay in Mount Abu."
+      },
+      {
+        "day": 4,
+        "title": "Departure | End of Trip With Cherished Memories",
+        "summary": "Enjoy breakfast, check out, and transfer back to Udaipur for drop-off at the airport, railway station, or bus station."
+      }
+    ],
+    "next_batches": [],
+    "review_signal": null,
+    "scraped_at": "2026-12-24T20:23:45Z"
+  },
+  {
+    "trip_id": "live-deyor-rajasthan-s-royal-circuit-5n-6d-jaipur-jodhpur-j",
+    "trip_key": "live-deyor-rajasthan-s-royal-circuit-5n-6d-jaipur-jodhpur-j",
+    "operator_id": "deyor",
+    "source_url": "https://www.deyor.in/tours/rajasthan-s-royal-circuit-5n-6d-jaipur-jodhpur-jaisalmer-journey-143048",
+    "title": "Rajasthan's Royal Circuit: 5N|6D Jaipur, Jodhpur & Jaisalmer Journey",
+    "days": 6,
+    "nights": 5,
+    "trip_scope": "multi_spot_circuit",
+    "edition_label": null,
+    "stops": [
+      {
+        "destination_id": "jaipur",
+        "stop_order": 1,
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "jaisalmer",
+        "stop_order": 2,
+        "nights_at_stop": 1
+      }
+    ],
+    "start_type": "gateway_city",
+    "start_location_id": "jaipur",
+    "start_location_name": "Jaipur",
+    "pickup_note": "Jaipur, Rajasthan, India",
+    "headline_price": 22035,
+    "sharing_tier": "Double/Triple Sharing",
+    "gst_included": false,
+    "est_total_price": 23137,
+    "price_changed_delta": null,
+    "group_size_min": 10,
+    "group_size_max": 16,
+    "meals_summary": "Daily Breakfast & Dinner",
+    "inclusions": [
+      "Daily Breakfast & Dinner as mentioned",
+      "Accommodation as per requirement",
+      "Sightseeing as per tour itinerary",
+      "Driver's allowance, Road tax and Fuel charges",
+      "Airport Pick and Drop at the time of arrival/departure"
+    ],
+    "exclusions": [
+      "All kinds of personal expenses such as tips, laundry, telephone bills and beverages and camera fees",
+      "Any other thing which is not mentioned in inclusions",
+      "Any other services not specified in the Column Inclusions",
+      "Extra activities",
+      "5% GST",
+      "Anything not in inclusions is excluded"
+    ],
+    "transit_summary": "Start: Jaipur",
+    "vibes": [
+      "friends",
+      "solo",
+      "road_trip"
+    ],
+    "style_sprite": "suv",
+    "active_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival in Jaipur | Welcome to the 'Pink City'",
+        "summary": "Meet your representative in Jaipur, transfer to hotel, visit Hawa Mahal, Jantar Mantar, City Palace and Museum, Govind Dev Ji Temple, and local market."
+      },
+      {
+        "day": 2,
+        "title": "Jaipur Sightseeing | Amber Fort and Forts of Jaipur",
+        "summary": "Visit Amer Fort, Jaigarh Fort, Nahargarh Fort, Jal Mahal photo stop, and Birla Temple."
+      },
+      {
+        "day": 3,
+        "title": "Jaipur to Jodhpur | Royal Forts and Markets",
+        "summary": "Drive to Jodhpur, check in to hotel, visit Mehrangarh Fort, Jaswant Thada, and Ghanta Ghar market."
+      },
+      {
+        "day": 4,
+        "title": "Jodhpur to Jaisalmer | Golden City Exploration",
+        "summary": "Drive to Jaisalmer with a stop at Jaisalmer War Memorial. Visit Jaisalmer Fort and shop for leather goods."
+      },
+      {
+        "day": 5,
+        "title": "Sightseeing in Jaisalmer | Desert Adventure",
+        "summary": "Visit Gadisar Lake, Patwon ki Haveli, Nathmahal ki Haveli, and Salim Singh ki Haveli. Head to Sam Sand Dunes for camel ride, dune bashing, folk performances, and bonfire."
+      },
+      {
+        "day": 6,
+        "title": "Jaisalmer to Jodhpur | Departure",
+        "summary": "Check out from desert camp, transfer back to Jodhpur, and get dropped at Jodhpur railway station or airport."
+      }
+    ],
+    "next_batches": [],
+    "review_signal": null,
+    "scraped_at": "2026-12-24T20:23:45Z"
+  },
+  {
     "trip_id": "live-deyor-ride-to-tawang-india-s-best-north-east-bike-trip-9d",
     "trip_key": "live-deyor-ride-to-tawang-india-s-best-north-east-bike-trip-9d",
     "operator_id": "deyor",
@@ -2723,13 +3038,18 @@
     "title": "Ride to Tawang [India's Best North East Bike Trip]",
     "days": 9,
     "nights": 8,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
-        "destination_id": "shillong",
+        "destination_id": "tawang",
         "stop_order": 1,
-        "nights_at_stop": 8
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "shillong",
+        "stop_order": 2,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "gateway_city",
@@ -2872,13 +3192,23 @@
     "title": "SPITI BIKE TRIP WITH SHIPKI LA AND LEPCHA LA PASS",
     "days": 10,
     "nights": 9,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
         "destination_id": "spiti",
         "stop_order": 1,
-        "nights_at_stop": 9
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "manali",
+        "stop_order": 2,
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "jibhi_tirthan",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "major_hub",
@@ -3058,6 +3388,86 @@
     "next_batches": [],
     "review_signal": null,
     "scraped_at": "2026-12-24T17:45:06Z"
+  },
+  {
+    "trip_id": "live-deyor-udaipur-kumbhalgarh-a-2n-3d-journey-through-time",
+    "trip_key": "live-deyor-udaipur-kumbhalgarh-a-2n-3d-journey-through-time",
+    "operator_id": "deyor",
+    "source_url": "https://www.deyor.in/tours/udaipur-kumbhalgarh-a-2n-3d-journey-through-time-143044",
+    "title": "Udaipur & Kumbhalgarh: A 2N|3D Journey Through Time",
+    "days": 3,
+    "nights": 2,
+    "trip_scope": "single_spot",
+    "edition_label": null,
+    "stops": [
+      {
+        "destination_id": "udaipur",
+        "stop_order": 1,
+        "nights_at_stop": 1
+      }
+    ],
+    "start_type": "gateway_city",
+    "start_location_id": "udaipur",
+    "start_location_name": "Udaipur",
+    "pickup_note": "Udaipur, Rajasthan, India",
+    "headline_price": 8800,
+    "sharing_tier": "Double/Triple Sharing",
+    "gst_included": false,
+    "est_total_price": 9240,
+    "price_changed_delta": null,
+    "group_size_min": 10,
+    "group_size_max": 16,
+    "meals_summary": "Daily Breakfast & Dinner",
+    "inclusions": [
+      "Daily Breakfast & Dinner as mentioned",
+      "Accommodation as per requirement",
+      "Sightseeing as per tour itinerary",
+      "Driver's allowance, Road tax and Fuel charges",
+      "Airport Pick and Drop at the time of arrival/departure"
+    ],
+    "exclusions": [
+      "All kinds of personal expenses such as tips, laundry, telephone bills and beverages and camera fees",
+      "Any other thing which is not mentioned in inclusions",
+      "Any other services not specified in the Column \"Inclusions\"",
+      "Extra activities",
+      "5% GST",
+      "Anything not in inclusions is excluded"
+    ],
+    "transit_summary": "Start: Udaipur",
+    "vibes": [
+      "friends",
+      "solo",
+      "offbeat"
+    ],
+    "style_sprite": "camp",
+    "active_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival in Udaipur | Welcome to the City of Lakes",
+        "summary": "Arrive in Udaipur, visit Sahelion-ki-Bari garden, relax at Fateh Sagar Lake, and visit the Under the Sun Aquarium."
+      },
+      {
+        "day": 2,
+        "title": "Udaipur to Kumbhalgarh | Explore the Second Longest Fortified Wall in the World",
+        "summary": "Drive to Kumbhalgarh, visit Kumbhalgarh Fort and Badal Mahal, with an option for a jeep safari in Kumbhalgarh Wildlife Sanctuary, then return to Udaipur."
+      },
+      {
+        "day": 3,
+        "title": "Departure | End of Trip With a Bag Full of Lifetime Memories",
+        "summary": "Check out from the hotel and get transferred to the Udaipur railway station or airport for your return journey."
+      }
+    ],
+    "next_batches": [],
+    "review_signal": null,
+    "scraped_at": "2026-12-24T20:23:45Z"
   },
   {
     "trip_id": "live-deyor-winter-spiti-expedition-4x4-9d",
@@ -3882,13 +4292,18 @@
     "title": "X-MAS & NYE SPL – KERALA GROUP TRIP",
     "days": 5,
     "nights": 4,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
         "destination_id": "munnar",
         "stop_order": 1,
-        "nights_at_stop": 4
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "alleppey",
+        "stop_order": 2,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "gateway_city",
@@ -4330,14 +4745,19 @@
     "edition_label": null,
     "stops": [
       {
-        "destination_id": "kasol",
+        "destination_id": "manali",
         "stop_order": 1,
-        "nights_at_stop": 3
+        "nights_at_stop": 1
       },
       {
-        "destination_id": "manali",
+        "destination_id": "kasol",
         "stop_order": 2,
-        "nights_at_stop": 3
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "jibhi_tirthan",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "major_hub",
@@ -4458,13 +4878,23 @@
     "title": "All Girls Meghalaya Backpacking with Kaziranga",
     "days": 7,
     "nights": 6,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
         "destination_id": "shillong",
         "stop_order": 1,
-        "nights_at_stop": 6
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "dawki",
+        "stop_order": 2,
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "cherrapunji",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "gateway_city",
@@ -4579,14 +5009,19 @@
     "edition_label": null,
     "stops": [
       {
-        "destination_id": "kasol",
+        "destination_id": "manali",
         "stop_order": 1,
-        "nights_at_stop": 3
+        "nights_at_stop": 1
       },
       {
-        "destination_id": "manali",
+        "destination_id": "kasol",
         "stop_order": 2,
-        "nights_at_stop": 3
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "jibhi_tirthan",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "major_hub",
@@ -4817,13 +5252,18 @@
     "title": "Kedarkantha Trek",
     "days": 5,
     "nights": 4,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
-        "destination_id": "rishikesh",
+        "destination_id": "kedarkantha",
         "stop_order": 1,
-        "nights_at_stop": 4
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "rishikesh",
+        "stop_order": 2,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "gateway_city",
@@ -5225,39 +5665,71 @@
     "trip_id": "live-justwravel-rajasthan-backpacking-8d",
     "trip_key": "live-justwravel-rajasthan-backpacking-8d",
     "operator_id": "justwravel",
-    "source_url": "https://www.justwravel.com",
-    "title": "Rajasthan Backpacking",
+    "source_url": "https://www.justwravel.com/backpacking-trips/india/rajasthan/rajasthan-backpacking-to-udaipur-jaisalmer-jaipur",
+    "title": "Rajasthan Backpacking to Jaipur Udaipur Jodhpur Jaisalmer",
     "days": 8,
     "nights": 7,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
-        "destination_id": "jaisalmer",
+        "destination_id": "jaipur",
         "stop_order": 1,
-        "nights_at_stop": 7
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "udaipur",
+        "stop_order": 2,
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "jaisalmer",
+        "stop_order": 3,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "gateway_city",
     "start_location_id": "jaipur",
     "start_location_name": "Jaipur",
-    "pickup_note": "Auto-extracted from operator homepage via Gemini — verify pickup/dates on site.",
+    "pickup_note": "Jaipur",
     "headline_price": 27500,
-    "sharing_tier": "Lowest advertised",
-    "gst_included": false,
-    "est_total_price": 28875,
-    "price_changed_delta": null,
-    "group_size_min": null,
-    "group_size_max": null,
-    "meals_summary": "Check operator site",
+    "sharing_tier": "Accommodations on sharing basis as per Itinerary",
+    "gst_included": true,
+    "est_total_price": 27500,
+    "price_changed_delta": -1375,
+    "group_size_min": 10,
+    "group_size_max": 16,
+    "meals_summary": "MAP Plan (Total 12 Meals)",
     "inclusions": [
-      "Auto-extracted listing — verify full inclusions on operator site"
+      "Tempo traveler for Jaipur to Jaipur transportation",
+      "Accommodations on sharing basis as per Itinerary",
+      "Meal Plan: MAP Plan (Total 12 Meals)",
+      "Rajasthani Dinner at Day 6",
+      "Rajasthani Cultural Program in Jaisalmer",
+      "Camel Safari and Jeep Safari in Jaisalmer",
+      "Complimentary evening snacks in Jaisalmer",
+      "The trip Captain will be present at all times during the tour",
+      "Sightseeing as per the Itinerary",
+      "Local Guide",
+      "Food Tour in Jodhpur",
+      "All kinds of Permits",
+      "First Aid Kits",
+      "Driver Allowance",
+      "Toll Taxes and Parking Charges",
+      "State and other Taxes",
+      "5% GST"
     ],
     "exclusions": [
-      "Assumed +5% GST extra until trip-detail page parsed",
-      "Transit to gateway if separate"
+      "Early check-in & Late Check-out at the hotel",
+      "Any additional expenses of personal nature",
+      "Additional accommodation/food costs incurred due to any delayed travel",
+      "Any lunch and other meals not mentioned in Package Inclusions",
+      "Any Airfare / Rail fare other than what is mentioned in Inclusions",
+      "Monument entry fees during sightseeing",
+      "Additional Costs due to Flight Cancellations, Landslides, Roadblocks, and other natural calamities",
+      "Any other services not specified above in inclusions"
     ],
-    "transit_summary": "Extracted from homepage summary",
+    "transit_summary": "Start: Jaipur",
     "vibes": [
       "solo",
       "friends"
@@ -5277,10 +5749,51 @@
       11,
       12
     ],
-    "itinerary": [],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Jaipur Arrival | Amer Fort | Hawa Mahal | Local Market",
+        "summary": "Arrive in Jaipur, visit Amer Fort, Hawa Mahal, and explore the local market."
+      },
+      {
+        "day": 2,
+        "title": "Jaipur to Udaipur (390 Kilometers) | Lake Pichola (If Time Permits)",
+        "summary": "Travel from Jaipur to Udaipur and enjoy Lake Pichola if time permits."
+      },
+      {
+        "day": 3,
+        "title": "Udaipur Sightseeing | City Palace | Sajjangarh Fort | Lake Pichola",
+        "summary": "Explore Udaipur including City Palace, Sajjangarh Fort, and Lake Pichola."
+      },
+      {
+        "day": 4,
+        "title": "Udaipur to Jodhpur (250 Kilometers) via Haldighati & Kumbhalgarh Fort",
+        "summary": "Drive from Udaipur to Jodhpur visiting Haldighati and Kumbhalgarh Fort along the way."
+      },
+      {
+        "day": 5,
+        "title": "Jodhpur Sightseeing & Food Tour",
+        "summary": "Sightseeing in Jodhpur followed by a traditional food tour."
+      },
+      {
+        "day": 6,
+        "title": "Jodhpur to Jaisalmer (280 Kilometers)",
+        "summary": "Journey from Jodhpur to Jaisalmer with desert experiences."
+      },
+      {
+        "day": 7,
+        "title": "Jaisalmer Sightseeing | Overnight Travel to Jaipur via Jodhpur",
+        "summary": "Explore Jaisalmer sightseeing and take an overnight return journey to Jaipur."
+      },
+      {
+        "day": 8,
+        "title": "Arrival in Jaipur | Trip Ends",
+        "summary": "Arrive back in Jaipur where the trip ends."
+      }
+    ],
     "next_batches": [],
     "review_signal": null,
-    "scraped_at": "2026-12-24T17:30:56Z"
+    "scraped_at": "2026-12-24T20:23:45Z"
   },
   {
     "trip_id": "live-justwravel-spiti-winter-expedition-4x4-9d",
@@ -7136,13 +7649,18 @@
     "title": "Long Weekend Coorg & Wayanad Backpacking Trip",
     "days": 4,
     "nights": 3,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
-        "destination_id": "wayanad",
+        "destination_id": "coorg",
         "stop_order": 1,
-        "nights_at_stop": 3
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "wayanad",
+        "stop_order": 2,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "major_hub",
@@ -9727,13 +10245,18 @@
     "title": "Tirthan Valley",
     "days": 5,
     "nights": 4,
-    "trip_scope": "single_spot",
+    "trip_scope": "multi_spot_circuit",
     "edition_label": null,
     "stops": [
       {
-        "destination_id": "kasol",
+        "destination_id": "jibhi_tirthan",
         "stop_order": 1,
-        "nights_at_stop": 4
+        "nights_at_stop": 1
+      },
+      {
+        "destination_id": "kasol",
+        "stop_order": 2,
+        "nights_at_stop": 1
       }
     ],
     "start_type": "gateway_city",
