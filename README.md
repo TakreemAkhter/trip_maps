@@ -178,16 +178,16 @@ git push origin main
 
 ---
 
-## Cloudflare Pages Setup
+## Cloudflare Deployment Setup (Workers Static Assets, $0/mo)
 
 1. Push this repo to GitHub.
-2. In **Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git**, select the repo.
+2. In **Cloudflare Dashboard → Workers & Pages → + Create application → From Git repository → Continue with GitHub**, select the repo.
 3. Configure:
-   - **Framework preset:** `Vite`
    - **Build command:** `npm run ci`
-   - **Build output directory:** `dist`
+   - **Deploy command:** `npx wrangler deploy` *(reads `wrangler.jsonc`, which serves `./dist` as static assets)*
+   - **Preview command:** *(leave blank)*
    - **Environment variables:** *(none needed — Gemini runs strictly offline)*
-4. Deploy. Every push to `main` validates data, builds, and updates the live HTTPS PWA automatically.
+4. Deploy. Every push to `main` validates data, builds, and updates your live `*.workers.dev` HTTPS PWA automatically. *(And `public/_headers` is honored automatically for 30-day asset caching and 5-minute JSON freshness.)*
 
 ---
 
