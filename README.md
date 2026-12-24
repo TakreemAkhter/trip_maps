@@ -10,6 +10,17 @@ Instead of Googling scattered operator sites (ZoTrips/Zostel, JustWravel, Captur
 
 ---
 
+## Key Features
+
+- **Live disaster & safety news:** Regional disruption alerts sourced from **USGS Earthquakes** and **Google News RSS** (storms, floods, landslides, protests, roadblocks) with source links and past-month filtering.
+- **Month switcher & best time to visit:** Pick the month you're traveling to see honest weather (`Peak` / `Mixed` / `Off-Season`) and crowd levels directly on the map, plus a **Best Time** filter.
+- **Distance & how to reach from major cities:** Select your starting hub (**Bengaluru, Delhi, Mumbai, Hyderabad**) to see travel time, mode (flight/train/bus/ferry), and estimated round-trip reach cost separately from the tour fee.
+- **Side-by-side operator cost comparison:** Compare 2–3 trips across operators with true estimated totals (base fee, sharing tier, `+5% GST`, reach cost, inclusions/exclusions, and day-by-day itineraries).
+- **Solo, adventure & vibe filters:** Filter trips by travel style (`Solo`, `Adventure`, `Friends`, `Coast`, `Peaks`, `Road Trip`, `Islands`, `Offbeat`) — with multi-stop circuits highlighted straight on the map.
+- **Local food recommendations:** Highlights food-famous destinations with regional culinary styles and signature dishes.
+
+---
+
 ## Live Architecture
 
 The core design decision is **separating an offline AI/OLAP pipeline from a $0/mo static edge frontend**:
@@ -21,12 +32,12 @@ flowchart LR
         B --> C["Silver: Gemini Structured ETL\nresponse_schema + Pydantic\n2-Retry Backoff & 3-Model Fallback"]
         C --> D["Targeted LLM Repair\n+ Geo-Coherence Reject Guard"]
         D --> E["Gold: Local DuckDB\nM:N trip_stops · SCD2-lite\ncontent_hash · llm_cache"]
-        E --> F["7-Point DQ Gate\ntest_data_quality.py"]
+        E --> F["9-Point DQ Gate\ntest_data_quality.py"]
     end
 
     subgraph Edge["Static Delivery ($0/mo)"]
         F -->|"export.py"| G["public/data/*.json\n(~410 KB)"]
-        G -->|"git push main"| H["Cloudflare Pages CI\nnpm run ci"]
+        G -->|"git push main"| H["Cloudflare Workers Builds\nnpm run ci"]
         H --> I["Global Edge CDN\nReact + Vite + PWA"]
     end
 ```
